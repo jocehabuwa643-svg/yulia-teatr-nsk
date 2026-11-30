@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "note": "Школы, детские сады и ДК/клубы по данным OpenStreetMap (ODbL); возможны пропуски. Потенциал на выезд = школы + детские сады (без коэффициентов). Обновляется раз в неделю: scripts/fetch-leads.mjs.",
-  "updated_at": "2026-11-23T10:59:26.897Z",
+  "updated_at": "2026-11-30T12:00:17.041Z",
   "stale": false,
   "sources": [
     {
@@ -10,10 +10,10 @@
       "url": "https://www.openstreetmap.org/copyright",
       "license": "ODbL 1.0 — © участники OpenStreetMap",
       "note": "Теги amenity=school / kindergarten / community_centre / arts_centre; неполно, возможны пропуски",
-      "fetched_at": "2026-11-23T10:59:26.897Z",
+      "fetched_at": "2026-11-30T12:00:17.041Z",
       "status": "ok",
       "items": 800,
-      "osm_data_timestamp": "2026-11-23T11:06:48Z"
+      "osm_data_timestamp": "2026-11-30T12:11:22Z"
     }
   ],
   "places": [
@@ -5785,7 +5785,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-23T10:59:26.897Z",
+      "fetched_at": "2026-11-30T12:00:17.041Z",
       "stale": false,
       "districts": [
         {
@@ -6262,7 +6262,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-23T10:59:26.897Z",
+      "fetched_at": "2026-11-30T12:00:17.041Z",
       "stale": false
     },
     {
@@ -6473,7 +6473,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-23T10:59:26.897Z",
+      "fetched_at": "2026-11-30T12:00:17.041Z",
       "stale": false
     },
     {
@@ -6516,7 +6516,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-23T10:59:26.897Z",
+      "fetched_at": "2026-11-30T12:00:17.041Z",
       "stale": false
     },
     {
@@ -6567,7 +6567,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-23T10:59:26.897Z",
+      "fetched_at": "2026-11-30T12:00:17.041Z",
       "stale": false
     },
     {
@@ -6650,7 +6650,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-23T10:59:26.897Z",
+      "fetched_at": "2026-11-30T12:00:17.041Z",
       "stale": false
     }
   ],

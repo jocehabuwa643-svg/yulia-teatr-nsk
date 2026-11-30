@@ -40,7 +40,7 @@
    "source_url": "https://2gis.ru/novosibirsk/firm/70000001111770325/tab/prices",
    "fetched_at": "2026-11-18",
    "confidence": "medium",
-   "checked_at": "2026-11-21T04:02:48.801Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "skipped_policy"
   },
   {
@@ -151,16 +151,17 @@
    "source_url": "https://nsk.nik-show.ru/show/",
    "fetched_at": "2026-11-22",
    "confidence": "medium",
-   "checked_at": "2026-11-21T03:22:02.004Z",
-   "check_status": "ok",
+   "checked_at": "2026-11-30T12:13:15.502Z",
+   "check_status": "changed",
    "observed": {
     "url": "https://nsk.nik-show.ru/show/",
     "http_status": 200,
-    "content_hash": "d58e90aef08aae6a",
-    "text_length": 4567,
-    "hash_at": "2026-11-21T03:22:02.004Z",
-    "last_ok_at": "2026-11-21T03:22:02.004Z",
-    "price": null
+    "content_hash": "e9c39f1e1e8510ae",
+    "text_length": 4812,
+    "hash_at": "2026-11-30T12:13:15.502Z",
+    "last_ok_at": "2026-11-30T12:13:15.502Z",
+    "price": null,
+    "changed_at": "2026-11-30T12:13:15.502Z"
    },
    "cases": [
     {
@@ -194,7 +195,7 @@
    "source_url": "https://nsk-warstation.ru/classvr",
    "fetched_at": "2026-11-21",
    "confidence": "medium",
-   "checked_at": "2026-11-21T03:22:02.004Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "ok",
    "observed": {
     "url": "https://nsk-warstation.ru/classvr",
@@ -202,7 +203,7 @@
     "content_hash": "9d2f386c3f329011",
     "text_length": 2349,
     "hash_at": "2026-11-21T03:22:02.004Z",
-    "last_ok_at": "2026-11-21T03:22:02.004Z",
+    "last_ok_at": "2026-11-30T12:13:15.502Z",
     "price": null
    },
    "cases": [
@@ -277,7 +278,7 @@
    "source_url": "https://unc-planetary.ru/",
    "fetched_at": "2026-11-21",
    "confidence": "medium",
-   "checked_at": "2026-11-21T18:16:33.220Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "ok",
    "observed": {
     "url": "https://unc-planetary.ru/",
@@ -285,7 +286,7 @@
     "content_hash": "e36c98e613a2cec2",
     "text_length": 4396,
     "hash_at": "2026-11-21T03:22:02.004Z",
-    "last_ok_at": "2026-11-21T18:16:33.220Z",
+    "last_ok_at": "2026-11-30T12:13:15.502Z",
     "price": {
      "value": 300,
      "unit": "₽",
@@ -293,7 +294,7 @@
      "kind": "ticket",
      "snippet": "путников планет, а также самые интересные и необычные факты о них. Купить билет От 300 руб. Лекции для всех Подробнее Животные в космосе Лекция — истор",
      "source_url": "https://unc-planetary.ru/",
-     "fetched_at": "2026-11-21T18:16:33.220Z",
+     "fetched_at": "2026-11-30T12:13:15.502Z",
      "confidence": "low",
      "method": "auto-regex"
     }
@@ -330,17 +331,17 @@
    "source_url": "https://sovenok.edusite.ru/magicpage.html?page=971598",
    "fetched_at": "2026-11-18",
    "confidence": "medium",
-   "checked_at": "2026-11-23T11:08:21.736Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "changed",
    "observed": {
     "url": "https://sovenok.edusite.ru/magicpage.html?page=971598",
     "http_status": 200,
-    "content_hash": "45049be1b0ab9216",
-    "text_length": 36969,
-    "hash_at": "2026-11-23T11:08:21.736Z",
-    "last_ok_at": "2026-11-23T11:08:21.736Z",
+    "content_hash": "0d0e73629f0df289",
+    "text_length": 37560,
+    "hash_at": "2026-11-30T12:13:15.502Z",
+    "last_ok_at": "2026-11-30T12:13:15.502Z",
     "price": null,
-    "changed_at": "2026-11-23T11:08:21.736Z"
+    "changed_at": "2026-11-30T12:13:15.502Z"
    },
    "cases": [
     {
@@ -374,16 +375,17 @@
    "source_url": "https://ds428nsk.edusite.ru/",
    "fetched_at": "2026-11-18",
    "confidence": "medium",
-   "checked_at": "2026-11-21T03:22:02.004Z",
-   "check_status": "ok",
+   "checked_at": "2026-11-30T12:13:15.502Z",
+   "check_status": "changed",
    "observed": {
     "url": "https://ds428nsk.edusite.ru/",
     "http_status": 200,
-    "content_hash": "ce9d08c122e44e8b",
-    "text_length": 165351,
-    "hash_at": "2026-11-21T03:22:02.004Z",
-    "last_ok_at": "2026-11-21T03:22:02.004Z",
-    "price": null
+    "content_hash": "1183cde986deee23",
+    "text_length": 164332,
+    "hash_at": "2026-11-30T12:13:15.502Z",
+    "last_ok_at": "2026-11-30T12:13:15.502Z",
+    "price": null,
+    "changed_at": "2026-11-30T12:13:15.502Z"
    },
    "verify_note": "Запись из исследования 18.11.2026; 21.11.2026 на главной странице сайта детсада № 428 не найдена (новости старше 2024 г. не проверены)."
   },
@@ -493,17 +495,17 @@
     }
    ],
    "verified_at": "2026-11-21",
-   "checked_at": "2026-11-23T11:08:21.736Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "changed",
    "observed": {
     "url": "https://puppets-nsk.ru/",
     "http_status": 200,
-    "content_hash": "dea1b9058affb611",
-    "text_length": 7555,
-    "hash_at": "2026-11-23T11:08:21.736Z",
-    "last_ok_at": "2026-11-23T11:08:21.736Z",
+    "content_hash": "2f4bb2219fa89719",
+    "text_length": 4013,
+    "hash_at": "2026-11-30T12:13:15.502Z",
+    "last_ok_at": "2026-11-30T12:13:15.502Z",
     "price": null,
-    "changed_at": "2026-11-23T11:08:21.736Z"
+    "changed_at": "2026-11-30T12:13:15.502Z"
    }
   },
   {
@@ -584,16 +586,17 @@
     }
    ],
    "verified_at": "2026-11-21",
-   "checked_at": "2026-11-23T11:08:21.736Z",
-   "check_status": "ok",
+   "checked_at": "2026-11-30T12:13:15.502Z",
+   "check_status": "changed",
    "observed": {
     "url": "https://www.nebo-nsk.ru/",
     "http_status": 200,
-    "content_hash": "028df747c6946950",
-    "text_length": 5152,
-    "hash_at": "2026-11-23T11:08:21.736Z",
-    "last_ok_at": "2026-11-23T11:08:21.736Z",
-    "price": null
+    "content_hash": "c219fdaf7acfd05f",
+    "text_length": 5162,
+    "hash_at": "2026-11-30T12:13:15.502Z",
+    "last_ok_at": "2026-11-30T12:13:15.502Z",
+    "price": null,
+    "changed_at": "2026-11-30T12:13:15.502Z"
    }
   },
   {
@@ -642,7 +645,7 @@
    "source_url": "https://2gis.ru/novosibirsk/search/%D0%9E%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%82%D0%B0%D0%BD%D1%86%D0%B0%D0%BC",
    "fetched_at": "2026-11-18",
    "confidence": "low",
-   "checked_at": "2026-11-21T04:02:48.801Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "skipped_policy"
   },
   {
@@ -928,7 +931,7 @@
    "source_url": "https://playpanda.ru/",
    "fetched_at": "2026-11-21",
    "confidence": "high",
-   "checked_at": "2026-11-21T18:16:33.220Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "ok",
    "observed": {
     "url": "https://playpanda.ru/",
@@ -936,7 +939,7 @@
     "content_hash": "56a63343590de333",
     "text_length": 7021,
     "hash_at": "2026-11-21T03:22:02.004Z",
-    "last_ok_at": "2026-11-21T18:16:33.220Z",
+    "last_ok_at": "2026-11-30T12:13:15.502Z",
     "price": null,
     "price_note": "на странице несколько цен или диапазон — автоматически не определено"
    },
@@ -969,7 +972,7 @@
    "source_url": "https://2gis.ru/novosibirsk/firm/70000001066510068",
    "fetched_at": "2026-11-18",
    "confidence": "low",
-   "checked_at": "2026-11-21T04:02:48.801Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "skipped_policy"
   },
   {
@@ -985,7 +988,7 @@
    "source_url": "https://zoon.ru/nsk/entertainment/mesto_semejnyh_torzhestv_i_detskij_loft_lisichka/price/",
    "fetched_at": "2026-11-18",
    "confidence": "low",
-   "checked_at": "2026-11-21T04:02:48.801Z",
+   "checked_at": "2026-11-30T12:13:15.502Z",
    "check_status": "skipped_policy"
   }
  ],
