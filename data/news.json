@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T02:15:20.031Z",
+  "updated_at": "2026-12-03T17:32:00.504Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 1,
+  "sources_failed": 0,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "ok",
       "items": 1,
       "total": 1,
-      "last_ok_at": "2026-12-03T02:15:20.031Z"
+      "last_ok_at": "2026-12-03T17:32:00.504Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-03T02:15:20.031Z"
+      "last_ok_at": "2026-12-03T17:32:00.504Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
-      "status": "error",
-      "items": 0,
-      "error": "Вести Новосибирск: таймаут 10000 мс",
-      "last_ok_at": "2026-12-02T13:17:28.844Z"
+      "fetched_at": "2026-12-03T17:32:00.504Z",
+      "status": "ok",
+      "items": 7,
+      "total": 30,
+      "last_ok_at": "2026-12-03T17:32:00.504Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "ok",
-      "items": 2,
+      "items": 3,
       "total": 60,
-      "last_ok_at": "2026-12-03T02:15:20.031Z"
+      "last_ok_at": "2026-12-03T17:32:00.504Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "ok",
       "items": 1,
-      "total": 100,
-      "last_ok_at": "2026-12-03T02:15:20.031Z"
+      "total": 102,
+      "last_ok_at": "2026-12-03T17:32:00.504Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "ok",
       "items": 7,
       "total": 50,
-      "last_ok_at": "2026-12-03T02:15:20.031Z"
+      "last_ok_at": "2026-12-03T17:32:00.504Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "empty",
       "items": 0,
       "total": 30,
-      "last_ok_at": "2026-12-03T02:15:20.031Z"
+      "last_ok_at": "2026-12-03T17:32:00.504Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "ok",
-      "items": 7,
+      "items": 14,
       "total": 100,
-      "last_ok_at": "2026-12-03T02:15:20.031Z"
+      "last_ok_at": "2026-12-03T17:32:00.504Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-03T02:15:20.031Z",
+      "fetched_at": "2026-12-03T17:32:00.504Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,126 @@
     }
   ],
   "items": [
+    {
+      "id": "38441583e29f",
+      "title": "Без кассы — до первого миллиона: с 2028 года освобождение от ККТ получит лимит",
+      "summary": "С 1 января 2028 года организации и индивидуальные предприниматели, которые сейчас вправе работать без онлайн-кассы, утратят это право, если их расчеты за месяц достигнут 1 млн руб. Кассу придется…",
+      "url": "https://www.klerk.ru/user/2669399/721944/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-03T15:56:16.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "2f3b7af108e0",
+      "title": "Расходы самозанятых не имеют значения при расчете алиментов. «Ночной бухгалтер» № 2319",
+      "summary": "Папа-самозанятый должен отдать ребенку 25% своих доходов.",
+      "url": "https://www.klerk.ru/buh/articles/721811/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-03T14:00:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "8d3b05b3c786",
+      "title": "Иностранец как самозанятый: когда НПД подходит, а когда отношения с компанией становятся похожи на трудовые",
+      "summary": "Компания привлекает иностранного гражданина для выполнения работ. Вместо трудового договора ему предлагают зарегистрироваться самозанятым: исполнитель самостоятельно платит налог, а заказчику не…",
+      "url": "https://www.klerk.ru/user/2595456/721909/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-03T13:40:38.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "08144aba8a17",
+      "title": "Бизнесу на АУСН предложили разрешить менять объект налогообложения ежеквартально — кому это будет выгодно",
+      "summary": "ТПП предлагает разрешить переход между объектами «доходы» и «доходы минус расходы» с начала каждого квартала. Пересчитывать налог за завершенные периоды будет нельзя.",
+      "url": "https://www.klerk.ru/buh/news/721388/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-03T13:10:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "af86a986c9eb",
+      "title": "КУБ дня. Про торговый сбор при переезде",
+      "summary": "Магазин переехал и поменял ИФНС. Нужно ли платить торговый сбор по обоим адресам?",
+      "url": "https://www.klerk.ru/buh/articles/721900/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-03T12:25:10.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "756ff7ff5943",
+      "title": "Гонки на надувной ракете устроили для детей с ОВЗ в Новосибирске",
+      "summary": "Забеги на надувных лыжах и в больших ботинках стали самыми зрелищными этапами необычного многоборья. Игровые состязания устроили для детей с ограниченными возможностями здоровья в центре «Заря».",
+      "url": "https://nsknews.info/news/gonki-v-naduvnyx-raketax-ustroili-dlia-detei-s-ovz-v-novosibirske",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-03T11:50:00.000Z",
+      "topic": "industry"
+    },
+    {
+      "id": "0029663a5abc",
+      "title": "ИП нужно проверить сальдо ЕНС перед уплатой личных налогов — УФНС",
+      "summary": "Деньги, зарезервированные на ЕНС для уплаты налогов по уведомлению, могут направить на погашение более ранней задолженности.",
+      "url": "https://www.klerk.ru/buh/news/721397/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-03T11:15:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "9e5a619c6727",
+      "title": "Варвара Убель открыла джазовым концертом «Белый фестиваль» в Новосибирске",
+      "summary": "Программа объединила всемирно известные хиты и песни группы Ubel в неожиданной обработке.",
+      "url": "https://nsknews.info/news/varvara-ubel-otkryla-dzazovym-koncertom-belyi-festival-v-novosibirske",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-03T10:27:00.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "eb15bb5b198a",
+      "title": "Предприниматели Новосибирской области получили высокую оценку от Госдумы",
+      "summary": "Во встрече также приняли участие представители исполнительной власти региона и предприниматели. «Вы передовики по ряду направлений в сфере развития малого и среднего предпринимательства. Не только…",
+      "url": "https://www.nsktv.ru/news/ekonomika_i_biznes/predprinimateli_novosibirskoy_oblasti_poluchili_vysokuyu_otsenku_ot_gosdumy/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-03T05:31:04.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "3653fc11c7df",
+      "title": "Новосибирский театр представит современную версию балета «Щелкунчик»",
+      "summary": "По её словам, «Щелкунчик» — это мир сказки, знакомый каждому. Музыкальное сопровождение новой постановки создала лауреат премии ТЭФИ Ульяна Стратоницкая. Композитор с классическим академическим…",
+      "url": "https://www.nsktv.ru/news/kultura_i_iskusstvo/novosibirskiy_teatr_predstavit_sovremennuyu_versiyu_baleta_shchelkunchik_2/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-03T05:00:00.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "8d2a8d58866a",
+      "title": "Новосибирские школьники написали итоговое сочинение для допуска к ЕГЭ",
+      "summary": "Савва Нуждин перед экзаменом не переживает. Уверен: раз учил, с итоговым сочинением справится. Тем более, с запасом энергии в кармане. «Меня провожала мама дома. Спросила, буду ли я кушать, я…",
+      "url": "https://www.nsktv.ru/news/education/novosibirskie_shkolniki_napisali_itogovoe_sochinenie_dlya_dopuska_k_ege/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-03T04:03:55.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "662d20bb775f",
+      "title": "«Ростелеком» покажет премьеру балета «Щелкунчик» из новосибирского театра",
+      "summary": "Задача телеканала — захватить картинку и звук из зрительного зала и оркестровой ямы. А «Ростелеком» как оператор связи обеспечивает передачу этого сигнала в максимально высоком качестве до самых…",
+      "url": "https://www.nsktv.ru/news/obshchestvo/rostelekom_pokazhet_premeru_baleta_shchelkunchik_iz_novosibirskogo_teatra/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-03T02:48:06.000Z",
+      "topic": "city"
+    },
     {
       "id": "5a71a805024e",
       "title": "В Новосибирске детский сад выплатит 50 тысяч рублей за травму ребёнка",
@@ -142,26 +262,6 @@
       "topic": "city"
     },
     {
-      "id": "1868907b2cdb",
-      "title": "Директор платформы объяснил, за что бизнес платит при работе с самозанятыми",
-      "summary": "При работе с десятками исполнителей нужно оформлять договоры и собирать акты и чеки. «Получите — Распишитесь» берет на себя часть этой работы и получает комиссию с компании-заказчика.",
-      "url": "https://www.klerk.ru/buh/news/721454/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-02T13:43:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "06aa6b59b464",
-      "title": "Маркетплейс выплатил деньги в январе — в каком году селлеру учесть доход на УСН",
-      "summary": "Если покупатель оплатил заказ в декабре, а маркетплейс перечислил деньги продавцу в январе, выручка войдет в доходы за декабрь. В КУДиР нужно записать полную сумму заказа до удержания комиссии.",
-      "url": "https://www.klerk.ru/buh/news/720687/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-02T12:15:00.000Z",
-      "topic": "taxes"
-    },
-    {
       "id": "1c3582f49899",
       "title": "Новосибирский музыкальный театр готовит к премьере своего «Щелкунчика»",
       "summary": "Свою версию балета по знаменитой сказке Гофмана готовят в музыкальном театре. Сюжет оставили прежним, а вот музыка и хореография будут существенно отличаться от традиционных. «Щелкунчик. Тайна…",
@@ -170,46 +270,6 @@
       "source_url": "https://nsknews.info/",
       "published_at": "2026-12-02T11:55:00.000Z",
       "topic": "city"
-    },
-    {
-      "id": "ac872099d073",
-      "title": "Как «проверенный» бухгалтер для ИП и ООО сливает миллионы. 4 ошибки собственника в отношениях с главбухом",
-      "summary": "Собственники не хотят лезть в бухгалтерию, и в итоге их «эффективные» штатники сливают миллионы, которые можно было спасти. В статье собрано множество реальных кейсов такого спасения после того, как…",
-      "url": "https://www.klerk.ru/blogs/zinin-biznes-khab/721677/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-02T11:25:02.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "77f378713e61",
-      "title": "ПСН в Ленинградской области с 2027 года: сокращение перечня видов деятельности и двукратное увеличение стоимости патентов",
-      "summary": "Пока предприниматели обсуждают снижение федерального лимита доходов для применения ПСН, регионы продолжают менять собственное законодательство о патентной системе налогообложения.",
-      "url": "https://www.klerk.ru/user/2024178/721655/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-02T10:38:11.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "02910ca4f08d",
-      "title": "Лимит 20 млн для УСН и патента: 4 скрытые ловушки в договорах аренды, из-за которых собственники внезапно попадают на НДС",
-      "summary": "Многие собственники коммерческой недвижимости и их бухгалтеры в конце года сталкиваются с неприятным сюрпризом.",
-      "url": "https://www.klerk.ru/user/2738837/721657/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-02T10:12:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "ce13b388fc90",
-      "title": "Сайты систематических нарушителей правил ККТ смогут блокировать",
-      "summary": "К 1 февраля 2027 года создадут реестр нарушителей, а с 1 июня их ресурсы с предложениями товаров, работ и услуг смогут блокировать. Изменения будут вводить поэтапно.",
-      "url": "https://www.klerk.ru/buh/news/721592/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-02T09:50:00.000Z",
-      "topic": "taxes"
     },
     {
       "id": "092abc3a2296",
@@ -232,16 +292,6 @@
       "topic": "city"
     },
     {
-      "id": "44e82a6cbadb",
-      "title": "Новосибирский театр представит современную версию балета «Щелкунчик»",
-      "summary": "Увидеть результат эксперимента смогут зрители по всей Сибири: 3 декабря в 19:00 телеканал «Сибирь 24» совместно с «Ростелекомом» проведет прямую трансляцию спектакля. О работе над постановкой…",
-      "url": "https://www.nsktv.ru/news/kultura_i_iskusstvo/novosibirskiy_teatr_predstavit_sovremennuyu_versiyu_baleta_shchelkunchik/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-02T08:35:45.000Z",
-      "topic": "city"
-    },
-    {
       "id": "d4c83a3aabf8",
       "title": "Новая детская площадка открылась в Новосибирске по программе «Территория детства»",
       "summary": "Ещё недавно здесь были гаражи и заросли. Дорога через них для местных жителей была тем ещё испытанием, а рядом находится школа. Теперь на этом месте новая площадка с тренажёрами, качелями, турниками…",
@@ -250,26 +300,6 @@
       "source_url": "https://www.nsktv.ru/",
       "published_at": "2026-12-02T05:34:19.000Z",
       "topic": "industry"
-    },
-    {
-      "id": "350dddbe9d1e",
-      "title": "Новосибирские законодатели поделились опытом поддержки малого бизнеса",
-      "summary": "Во встрече также участвовали представители исполнительной власти региона и предприниматели. «Вы передовики по ряду направлений в сфере развития малого и среднего предпринимательства. Не только по…",
-      "url": "https://www.nsktv.ru/news/ekonomika_i_biznes/novosibirskie_zakonodateli_podelilis_opytom_podderzhki_malogo_biznesa/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-02T04:35:00.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "f3977cb26f61",
-      "title": "Репетиция спектакля «Щелкунчик. Тайна старого мастера» прошла в Новосибирске",
-      "summary": "3 декабря в 19:00 телеканал «Сибирь 24» совместно с «Ростелекомом» проведет прямую трансляцию спектакля. Это не привычная постановка известного произведения Чайковского, а современная…",
-      "url": "https://www.nsktv.ru/news/kultura_i_iskusstvo/repetitsiya_spektaklya_shchelkunchik_tayna_starogo_mastera_proshla_v_novosibirske/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-02T03:45:02.000Z",
-      "topic": "city"
     },
     {
       "id": "2f7893327c2b",
@@ -309,16 +339,6 @@
       "source_name": "АиФ-Новосибирск",
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-12-01T09:01:46.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "44086ac11665",
-      "title": "Мировая премьера балета «Щелкунчик» пройдет в Новосибирском музыкальном театре",
-      "summary": "ГТРК «Новосибирск» и провайдер «Ростелеком» подарят возможность увидеть премьеру на сцене Новосибирского музыкального театра. Послезавтра, 3 декабря в 19:00 на канале «Сибирь 24» жители всех…",
-      "url": "https://www.nsktv.ru/news/kultura_i_iskusstvo/mirovaya_premera_baleta_shchelkunchik_proydet_v_novosibirskom_muzykalnom_teatre/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-01T08:25:37.000Z",
       "topic": "city"
     },
     {
@@ -382,16 +402,6 @@
       "topic": "culture"
     },
     {
-      "id": "edb0d14b33f1",
-      "title": "Капремонт здания ДК «40 лет ВЛКСМ» в Первомайке наметили на 2027 год",
-      "summary": "В мэрии Новосибирска поделились планами по восстановлению дома культуры «40 лет ВЛКСМ». Здание на улице Узорной, 1/2 в Первомайском районе пострадало в 2024 году из‑за аварии на теплосети.",
-      "url": "https://nsknews.info/news/kapremont-zdaniia-dk-40-let-vlksm-v-pervomaike-nametili-na-2027-god",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-11-30T00:30:00.000Z",
-      "topic": "city"
-    },
-    {
       "id": "7d3a1ff5b7ec",
       "title": "Глэмпинги, катки и фестивали: чем удивит зимний сезон в НСО",
       "summary": "",
@@ -419,16 +429,6 @@
       "source_name": "АиФ-Новосибирск",
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-11-27T14:41:24.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "19c55858743d",
-      "title": "Культурный Новосибирск: костюмы для сцены и спектакль о мадам Рубинштейн",
-      "summary": "Вышел новый выпуск нашего видеопроекта «Культурный Новосибирск», посвящённого самым необычным местам и ярким событиям в жизни города.",
-      "url": "https://nsknews.info/news/kulturnyi-novosibirsk-kostiumy-dlia-sceny-i-spektakl-o-madam-rubinstein",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-11-27T13:23:50.000Z",
       "topic": "city"
     },
     {
