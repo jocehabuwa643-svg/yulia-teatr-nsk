@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:45:38.145Z",
+  "updated_at": "2026-12-05T11:56:55.593Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 0,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
-      "status": "ok",
-      "items": 1,
-      "total": 4,
-      "last_ok_at": "2026-12-04T22:45:38.145Z"
+      "fetched_at": "2026-12-05T11:56:55.593Z",
+      "status": "empty",
+      "items": 0,
+      "total": 1,
+      "last_ok_at": "2026-12-05T11:56:55.593Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "ok",
       "items": 11,
       "total": 50,
-      "last_ok_at": "2026-12-04T22:45:38.145Z"
+      "last_ok_at": "2026-12-05T11:56:55.593Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "ok",
       "items": 4,
       "total": 30,
-      "last_ok_at": "2026-12-04T22:45:38.145Z"
+      "last_ok_at": "2026-12-05T11:56:55.593Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "ok",
-      "items": 5,
+      "items": 7,
       "total": 60,
-      "last_ok_at": "2026-12-04T22:45:38.145Z"
+      "last_ok_at": "2026-12-05T11:56:55.593Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "empty",
       "items": 0,
       "total": 103,
-      "last_ok_at": "2026-12-04T22:45:38.145Z"
+      "last_ok_at": "2026-12-05T11:56:55.593Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "ok",
       "items": 7,
       "total": 50,
-      "last_ok_at": "2026-12-04T22:45:38.145Z"
+      "last_ok_at": "2026-12-05T11:56:55.593Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "empty",
       "items": 0,
       "total": 30,
-      "last_ok_at": "2026-12-04T22:45:38.145Z"
+      "last_ok_at": "2026-12-05T11:56:55.593Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "ok",
       "items": 9,
       "total": 100,
-      "last_ok_at": "2026-12-04T22:45:38.145Z"
+      "last_ok_at": "2026-12-05T11:56:55.593Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-04T22:45:38.145Z",
+      "fetched_at": "2026-12-05T11:56:55.593Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,46 @@
     }
   ],
   "items": [
+    {
+      "id": "3f59b5a0964d",
+      "title": "ИП смогут не платить НДС при продаже билетов на культурные мероприятия с 1 января 2027 года",
+      "summary": "Власти расширили перечень льготников по НДС в индустрии культуры и развлечений. С 1 января 2027 года от налога при реализации билетов освободят не только профильные организации, но и индивидуальных…",
+      "url": "https://www.klerk.ru/buh/news/722046/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-05T09:16:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "79328c6b6f98",
+      "title": "Детские голоса снова зазвучат из репродукторов в парках Новосибирска",
+      "summary": "Юные чтецы снова будут создавать новогоднее настроение посетителям зелёных зон Новосибирска. В городе объявлен традиционный конкурс «Снежность». Проект уже в четвёртый раз откроет юные таланты среди…",
+      "url": "https://nsknews.info/news/detskie-golosa-snova-zazvucat-iz-reproduktorov-v-parkax-novosibirska",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-05T07:53:51.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "3e4b5ae23ed8",
+      "title": "Мигрантам грозит аннулирование патента и выезд из России при неуплате аванса за членов семьи",
+      "summary": "С 1 января 2027 года трудовые мигранты должны будут вносить фиксированный авансовый платеж за себя и каждого члена семьи на иждивении. При неуплате патент или разрешение на работу аннулируют либо не…",
+      "url": "https://www.klerk.ru/buh/news/722213/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-05T07:11:48.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "2f98003c8fc4",
+      "title": "Конкурс костюмов для сказочного дефиле объявили в Новосибирске",
+      "summary": "Необычный показ устроят в Рождество на главной сцене ПКиО «Сосновый бор». Новосибирцам предлагают поучаствовать в ярком дефиле, сшив костюмы героев русского фольклора.",
+      "url": "https://nsknews.info/news/konkurs-kostiumov-dlia-skazocnogo-defile-obieiavili-v-novosibirske",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-05T05:50:58.000Z",
+      "topic": "city"
+    },
     {
       "id": "574655a0949d",
       "title": "Налоговая объяснила, при каких доходах упрощенцам придется платить НДС в 2026 и последующих годах",
@@ -179,26 +219,6 @@
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
       "published_at": "2026-12-04T12:12:44.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "830966e1162d",
-      "title": "Можно ли работать на АУСН в другом регионе и открывать счета в обычных банках",
-      "summary": "Вести деятельность на АУСН в других субъектах РФ разрешено при условии, что компания или ИП зарегистрированы в регионе проведения эксперимента. А вот открывать расчетные счета в любых кредитных…",
-      "url": "https://www.klerk.ru/buh/news/722055/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-04T11:55:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "11bef2a66753",
-      "title": "Как узнать адрес регистрации ИП по ИНН или ОГРНИП для подачи иска в суд",
-      "summary": "Как получить выписку из ЕГРИП с адресом регистрации предпринимателя, сколько стоит запрос в налоговую и можно ли обратиться в суд, если место жительства ответчика неизвестно.",
-      "url": "https://www.klerk.ru/user/2651996/721982/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-04T11:00:00.000Z",
       "topic": "taxes"
     },
     {
@@ -292,16 +312,6 @@
       "topic": "industry"
     },
     {
-      "id": "9e5a619c6727",
-      "title": "Варвара Убель открыла джазовым концертом «Белый фестиваль» в Новосибирске",
-      "summary": "Программа объединила всемирно известные хиты и песни группы Ubel в неожиданной обработке.",
-      "url": "https://nsknews.info/news/varvara-ubel-otkryla-dzazovym-koncertom-belyi-festival-v-novosibirske",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-03T10:27:00.000Z",
-      "topic": "city"
-    },
-    {
       "id": "eb15bb5b198a",
       "title": "Предприниматели Новосибирской области получили высокую оценку от Госдумы",
       "summary": "Во встрече также приняли участие представители исполнительной власти региона и предприниматели. «Вы передовики по ряду направлений в сфере развития малого и среднего предпринимательства. Не только…",
@@ -329,16 +339,6 @@
       "source_name": "АиФ-Новосибирск",
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-12-02T15:41:17.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "1c3582f49899",
-      "title": "Новосибирский музыкальный театр готовит к премьере своего «Щелкунчика»",
-      "summary": "Свою версию балета по знаменитой сказке Гофмана готовят в музыкальном театре. Сюжет оставили прежним, а вот музыка и хореография будут существенно отличаться от традиционных. «Щелкунчик. Тайна…",
-      "url": "https://nsknews.info/news/novosibirskii-muzykalnyi-teatr-gotovit-k-premere-svoego-shhelkuncika",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-02T11:55:00.000Z",
       "topic": "city"
     },
     {
