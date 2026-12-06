@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:53:42.991Z",
+  "updated_at": "2026-12-06T22:29:17.730Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 0,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "empty",
       "items": 0,
       "total": 0,
-      "last_ok_at": "2026-12-06T11:53:42.991Z"
+      "last_ok_at": "2026-12-06T22:29:17.730Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "ok",
-      "items": 11,
+      "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-06T11:53:42.991Z"
+      "last_ok_at": "2026-12-06T22:29:17.730Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "ok",
       "items": 3,
       "total": 30,
-      "last_ok_at": "2026-12-06T11:53:42.991Z"
+      "last_ok_at": "2026-12-06T22:29:17.730Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "ok",
       "items": 7,
       "total": 60,
-      "last_ok_at": "2026-12-06T11:53:42.991Z"
+      "last_ok_at": "2026-12-06T22:29:17.730Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "ok",
       "items": 1,
       "total": 101,
-      "last_ok_at": "2026-12-06T11:53:42.991Z"
+      "last_ok_at": "2026-12-06T22:29:17.730Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "ok",
       "items": 7,
       "total": 50,
-      "last_ok_at": "2026-12-06T11:53:42.991Z"
+      "last_ok_at": "2026-12-06T22:29:17.730Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "empty",
       "items": 0,
       "total": 30,
-      "last_ok_at": "2026-12-06T11:53:42.991Z"
+      "last_ok_at": "2026-12-06T22:29:17.730Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "ok",
-      "items": 8,
+      "items": 5,
       "total": 100,
-      "last_ok_at": "2026-12-06T11:53:42.991Z"
+      "last_ok_at": "2026-12-06T22:29:17.730Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "fetched_at": "2026-12-06T22:29:17.730Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,16 @@
     }
   ],
   "items": [
+    {
+      "id": "9f3ea14c17a9",
+      "title": "Элементарно, Вольфганг! Новосибирский оперный театр показал оперу Моцарта а ля Конан Дойл и Агата Кристи",
+      "summary": "НОВАТ переместил редкую оперу Моцарта в эстетику английского усадебного детектива — далеко от эпохи и локации исходного либретто, но очень увлекательно Сообщение Элементарно, Вольфганг!…",
+      "url": "https://infopro54.ru/news/elementarno-volfgang-novosibirskij-opernyj-teatr-pokazal-operu-moczarta-a-lya-konan-dojl-i-agata-kristi/",
+      "source_name": "Infopro54",
+      "source_url": "https://infopro54.ru/category/news/society/culture/",
+      "published_at": "2026-12-06T12:00:57.000Z",
+      "topic": "culture"
+    },
     {
       "id": "3f58478f32a8",
       "title": "В театрах Новосибирска нашли кофе за 139 и 450 рублей",
@@ -520,16 +530,6 @@
       "source_url": "https://portal-kultura.ru/",
       "published_at": "2026-11-25T11:03:47.000Z",
       "topic": "culture"
-    },
-    {
-      "id": "bb47aa03e29d",
-      "title": "ТЮЗ имени Брянцева к 100-летию Корогодского покажет спектакль-альманах «Посвящение»",
-      "summary": "",
-      "url": "https://portal-kultura.ru/articles/news/379874-tyuz-imeni-bryantseva-k-100-letiyu-korogodskogo-pokazhet-spektakl-almanakh-posvyashchenie/",
-      "source_name": "Газета «Культура»",
-      "source_url": "https://portal-kultura.ru/",
-      "published_at": "2026-11-25T06:47:29.000Z",
-      "topic": "industry"
     }
   ]
 }
