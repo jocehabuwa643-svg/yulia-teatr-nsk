@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-05T22:29:16.700Z",
+  "updated_at": "2026-12-06T11:53:42.991Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 1,
+  "sources_failed": 0,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "empty",
       "items": 0,
       "total": 0,
-      "last_ok_at": "2026-12-05T22:29:16.700Z"
+      "last_ok_at": "2026-12-06T11:53:42.991Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "ok",
       "items": 11,
       "total": 50,
-      "last_ok_at": "2026-12-05T22:29:16.700Z"
+      "last_ok_at": "2026-12-06T11:53:42.991Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "total": 30,
-      "last_ok_at": "2026-12-05T22:29:16.700Z"
+      "last_ok_at": "2026-12-06T11:53:42.991Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "ok",
       "items": 7,
       "total": 60,
-      "last_ok_at": "2026-12-05T22:29:16.700Z"
+      "last_ok_at": "2026-12-06T11:53:42.991Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
-      "status": "empty",
-      "items": 0,
-      "total": 103,
-      "last_ok_at": "2026-12-05T22:29:16.700Z"
+      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "status": "ok",
+      "items": 1,
+      "total": 101,
+      "last_ok_at": "2026-12-06T11:53:42.991Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "ok",
       "items": 7,
       "total": 50,
-      "last_ok_at": "2026-12-05T22:29:16.700Z"
+      "last_ok_at": "2026-12-06T11:53:42.991Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
-      "status": "error",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
+      "status": "empty",
       "items": 0,
-      "error": "The operation was aborted due to timeout",
-      "last_ok_at": "2026-12-05T11:56:55.593Z"
+      "total": 30,
+      "last_ok_at": "2026-12-06T11:53:42.991Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "ok",
-      "items": 10,
+      "items": 8,
       "total": 100,
-      "last_ok_at": "2026-12-05T22:29:16.700Z"
+      "last_ok_at": "2026-12-06T11:53:42.991Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-05T22:29:16.700Z",
+      "fetched_at": "2026-12-06T11:53:42.991Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,16 @@
     }
   ],
   "items": [
+    {
+      "id": "3f58478f32a8",
+      "title": "В театрах Новосибирска нашли кофе за 139 и 450 рублей",
+      "summary": "Поход в театр в Новосибирске может потребовать дополнительных расходов не только на билеты, но и на посещение буфета.",
+      "url": "https://nsk.aif.ru/society/v-teatrah-novosibirska-nashli-kofe-za-139-i-450-rubley",
+      "source_name": "АиФ-Новосибирск",
+      "source_url": "https://nsk.aif.ru/",
+      "published_at": "2026-12-06T07:15:52.000Z",
+      "topic": "city"
+    },
     {
       "id": "168e74f70c98",
       "title": "РСПП предложил на три года заморозить порог НДС для малого бизнеса на уровне 20 млн рублей",
@@ -510,16 +520,6 @@
       "source_url": "https://portal-kultura.ru/",
       "published_at": "2026-11-25T11:03:47.000Z",
       "topic": "culture"
-    },
-    {
-      "id": "6d0facdeb87f",
-      "title": "Фестиваль «Книжная Сибирь» в Новосибирске принял свыше 12 тысяч гостей",
-      "summary": "",
-      "url": "https://nsk.aif.ru/society/festival-knizhnaya-sibir-v-novosibirske-prinyal-svyshe-12-tysyach-gostey",
-      "source_name": "АиФ-Новосибирск",
-      "source_url": "https://nsk.aif.ru/",
-      "published_at": "2026-11-25T09:22:33.000Z",
-      "topic": "city"
     },
     {
       "id": "bb47aa03e29d",
