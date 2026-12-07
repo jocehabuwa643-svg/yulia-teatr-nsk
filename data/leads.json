@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "note": "Школы, детские сады и ДК/клубы по данным OpenStreetMap (ODbL); возможны пропуски. Потенциал на выезд = школы + детские сады (без коэффициентов). Обновляется раз в неделю: scripts/fetch-leads.mjs.",
-  "updated_at": "2026-11-30T12:00:17.041Z",
+  "updated_at": "2026-12-07T11:53:32.294Z",
   "stale": false,
   "sources": [
     {
@@ -10,10 +10,10 @@
       "url": "https://www.openstreetmap.org/copyright",
       "license": "ODbL 1.0 — © участники OpenStreetMap",
       "note": "Теги amenity=school / kindergarten / community_centre / arts_centre; неполно, возможны пропуски",
-      "fetched_at": "2026-11-30T12:00:17.041Z",
-      "status": "ok",
+      "fetched_at": "2026-12-07T11:53:32.294Z",
+      "status": "partial",
       "items": 800,
-      "osm_data_timestamp": "2026-11-30T12:11:22Z"
+      "osm_data_timestamp": "2026-07-28T02:16:18Z"
     }
   ],
   "places": [
@@ -5785,7 +5785,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-30T12:00:17.041Z",
+      "fetched_at": "2026-12-07T11:53:32.294Z",
       "stale": false,
       "districts": [
         {
@@ -6262,7 +6262,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-30T12:00:17.041Z",
+      "fetched_at": "2026-12-07T11:53:32.294Z",
       "stale": false
     },
     {
@@ -6474,7 +6474,9 @@
       "objects_truncated": false,
       "source": "osm-overpass",
       "fetched_at": "2026-11-30T12:00:17.041Z",
-      "stale": false
+      "stale": true,
+      "stale_since": "2026-12-07T11:53:32.294Z",
+      "stale_reason": "ответ не JSON (перегрузка сервера?)"
     },
     {
       "id": "kochenevo",
@@ -6516,7 +6518,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-30T12:00:17.041Z",
+      "fetched_at": "2026-12-07T11:53:32.294Z",
       "stale": false
     },
     {
@@ -6567,7 +6569,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-30T12:00:17.041Z",
+      "fetched_at": "2026-12-07T11:53:32.294Z",
       "stale": false
     },
     {
@@ -6650,7 +6652,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-11-30T12:00:17.041Z",
+      "fetched_at": "2026-12-07T11:53:32.294Z",
       "stale": false
     }
   ],
@@ -6660,7 +6662,12 @@
     "culture": 48,
     "potential": 752,
     "places_total": 6,
-    "places_ok": 6,
-    "places_stale": 0
-  }
+    "places_ok": 5,
+    "places_stale": 1
+  },
+  "partial": true,
+  "stale_places": [
+    "iskitim"
+  ],
+  "stale_reason": "Искитим: ответ не JSON (перегрузка сервера?)"
 }
