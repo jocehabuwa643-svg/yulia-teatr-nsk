@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:24:00.249Z",
+  "updated_at": "2026-12-08T04:39:28.227Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 0,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
-      "status": "empty",
-      "items": 0,
-      "total": 0,
-      "last_ok_at": "2026-12-07T13:24:00.249Z"
+      "fetched_at": "2026-12-08T04:39:28.227Z",
+      "status": "ok",
+      "items": 1,
+      "total": 2,
+      "last_ok_at": "2026-12-08T04:39:28.227Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "ok",
       "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-07T13:24:00.249Z"
+      "last_ok_at": "2026-12-08T04:39:28.227Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
-      "status": "ok",
-      "items": 2,
-      "total": 30,
-      "last_ok_at": "2026-12-07T13:24:00.249Z"
+      "fetched_at": "2026-12-08T04:39:28.227Z",
+      "status": "empty",
+      "items": 0,
+      "total": 27,
+      "last_ok_at": "2026-12-08T04:39:28.227Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "ok",
-      "items": 6,
+      "items": 4,
       "total": 60,
-      "last_ok_at": "2026-12-07T13:24:00.249Z"
+      "last_ok_at": "2026-12-08T04:39:28.227Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
-      "status": "ok",
-      "items": 1,
-      "total": 103,
-      "last_ok_at": "2026-12-07T13:24:00.249Z"
+      "fetched_at": "2026-12-08T04:39:28.227Z",
+      "status": "empty",
+      "items": 0,
+      "total": 104,
+      "last_ok_at": "2026-12-08T04:39:28.227Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "ok",
       "items": 7,
       "total": 50,
-      "last_ok_at": "2026-12-07T13:24:00.249Z"
+      "last_ok_at": "2026-12-08T04:39:28.227Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "ok",
       "items": 1,
       "total": 30,
-      "last_ok_at": "2026-12-07T13:24:00.249Z"
+      "last_ok_at": "2026-12-08T04:39:28.227Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "ok",
-      "items": 11,
+      "items": 13,
       "total": 100,
-      "last_ok_at": "2026-12-07T13:24:00.249Z"
+      "last_ok_at": "2026-12-08T04:39:28.227Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-07T13:24:00.249Z",
+      "fetched_at": "2026-12-08T04:39:28.227Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,56 @@
     }
   ],
   "items": [
+    {
+      "id": "66ed014584df",
+      "title": "Выплатили участнику ООО долю имуществом? С 2027 года налог на УСН считают по-новому",
+      "summary": "С 01.01.2027 при выплате вышедшему участнику доли имуществом доходом ООО на УСН признается действительная стоимость доли, а не рыночная цена имущества (ФЗ от 23.03.2026 № 70-ФЗ). Разбираем, как…",
+      "url": "https://www.klerk.ru/user/aleksandr42/722477/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-07T17:27:57.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "eaa31fd22a99",
+      "title": "Когда вместо оптимизации арендный семейный бизнес получает каскад проблем. Разбираем на практике ошибки ИП",
+      "summary": "На реальном кейсе ИП разбираем, где заканчивается семейный арендный бизнес и начинается незаконное дробление. Почему формальное распределение ролей между супругами не спасает. При каких…",
+      "url": "https://www.klerk.ru/user/52431/722464/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-07T15:01:42.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "366bb2268d0a",
+      "title": "Станок продали раньше трех лет. Почему компании на УСН пришлось пересчитать прошлый год",
+      "summary": "Компания купила станок за 720 тыс. ₽ и учла затраты в расходах на УСН. Уже на следующий год оборудование продали в рассрочку. В декабре пришла только часть денег, а доплата за прошлый год возникла…",
+      "url": "https://www.klerk.ru/user/2707915/722462/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-07T14:30:12.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "9a13bec530ab",
+      "title": "Лимит патента для ИП в 2027 году: как считать доходы и когда менять режим",
+      "summary": "",
+      "url": "https://www.klerk.ru/blogs/poscenter/722455/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-07T13:51:05.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "41c27c58ac98",
+      "title": "Лимит доходов для УСН вырастет до 518,85 млн рублей в 2027 году",
+      "summary": "Новые ограничения начнут действовать с 1 января 2027 года. Для перехода на УСН доход организации за девять месяцев 2026 года не должен превышать 367,875 млн рублей.",
+      "url": "https://www.klerk.ru/buh/news/722221/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-07T12:56:00.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "34477f8717c5",
       "title": "«Главное, чтобы дети были счастливы»: жюри «Щелкунчика» о финале, репертуаре и «золотом треугольнике»",
@@ -162,53 +212,13 @@
       "topic": "city"
     },
     {
-      "id": "e18a26af650f",
-      "title": "Нужно ли ИП платить взносы, если деятельности нет – ответ налоговой",
-      "summary": "Если ИП временно не ведет деятельность, платить страховые взносы все равно придется.",
-      "url": "https://www.klerk.ru/buh/news/722341/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-07T10:50:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "59be450ecdd4",
-      "title": "Алименты, обман и автомойки у самозанятых в обзоре по налогу на профессиональный доход",
-      "summary": "Давно у нас не было новостей о самозанятых. О них и поговорим.",
-      "url": "https://www.klerk.ru/user/yuzvakmax/722409/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-07T10:36:47.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "939d2b71d9b6",
-      "title": "ИП на АУСН 20% продает товары на Wildberries: как считать лимит доходов",
-      "summary": "ИП на АУСН скоро превысит лимит доходов. Можно ли избежать этого, если оставить выручку за ноябрь-декабрь на балансе продавца до 2027 года?",
-      "url": "https://www.klerk.ru/buh/articles/722371/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-07T09:59:47.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "c24fb5ca62d9",
-      "title": "Патент (ПСН) в 2027 году и новый лимит 15 млн ₽: как не слететь и что выбрать вместо патента",
-      "summary": "Разбираем двойную проверку лимита 15 млн ₽ за 2026 и 2027 годы, ловушку совмещения ПСН и УСН, короткие патенты на 1–3 месяца и выбор между УСН без НДС и АУСН.",
-      "url": "https://www.klerk.ru/user/1835035/722368/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-07T08:31:05.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "17787055be93",
-      "title": "Комиссия и проблемы при выводе денег ИП на карту. Дайджест КУБа за 7 декабря 2026",
-      "summary": "Обсуждаем, как закрывать ООО «нулевкой» с дебиторкой и дивидендами, брать ли заказы на открытие бизнеса для клиентов, насколько вырастет работа при переходе ИП на АвтоУСН «доходы минус расходы», где…",
-      "url": "https://www.klerk.ru/buh/articles/722358/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-07T08:08:56.000Z",
+      "id": "c534bac6486b",
+      "title": "Расширен перечень показателей оценки финансово-хозяйственной деятельности компаний и предпринимателей",
+      "summary": "",
+      "url": "https://www.nalog.gov.ru/rn54/news/activities_fts/16681756/",
+      "source_name": "ФНС России (УФНС по Новосибирской области)",
+      "source_url": "https://www.nalog.gov.ru/rn54/",
+      "published_at": "2026-12-07T09:30:22.000Z",
       "topic": "taxes"
     },
     {
@@ -490,16 +500,6 @@
       "source_url": "https://portal-kultura.ru/",
       "published_at": "2026-11-27T13:04:08.000Z",
       "topic": "culture"
-    },
-    {
-      "id": "421f656ef067",
-      "title": "Актуальные изменения в применении онлайн-касс обсудят на вебинаре со специалистом ФНС России",
-      "summary": "",
-      "url": "https://www.nalog.gov.ru/rn54/news/activities_fts/16679283/",
-      "source_name": "ФНС России (УФНС по Новосибирской области)",
-      "source_url": "https://www.nalog.gov.ru/rn54/",
-      "published_at": "2026-11-27T09:30:57.000Z",
-      "topic": "taxes"
     },
     {
       "id": "d99e08cd0604",
