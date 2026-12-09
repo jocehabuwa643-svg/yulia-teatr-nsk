@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:25:15.333Z",
+  "updated_at": "2026-12-09T01:27:52.551Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 0,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
-      "status": "ok",
-      "items": 1,
-      "total": 2,
-      "last_ok_at": "2026-12-08T14:25:15.333Z"
+      "fetched_at": "2026-12-09T01:27:52.551Z",
+      "status": "empty",
+      "items": 0,
+      "total": 3,
+      "last_ok_at": "2026-12-09T01:27:52.551Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "ok",
       "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-08T14:25:15.333Z"
+      "last_ok_at": "2026-12-09T01:27:52.551Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "empty",
       "items": 0,
       "total": 30,
-      "last_ok_at": "2026-12-08T14:25:15.333Z"
+      "last_ok_at": "2026-12-09T01:27:52.551Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "ok",
       "items": 3,
       "total": 60,
-      "last_ok_at": "2026-12-08T14:25:15.333Z"
+      "last_ok_at": "2026-12-09T01:27:52.551Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "empty",
       "items": 0,
       "total": 107,
-      "last_ok_at": "2026-12-08T14:25:15.333Z"
+      "last_ok_at": "2026-12-09T01:27:52.551Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "ok",
       "items": 7,
       "total": 50,
-      "last_ok_at": "2026-12-08T14:25:15.333Z"
+      "last_ok_at": "2026-12-09T01:27:52.551Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "empty",
       "items": 0,
       "total": 30,
-      "last_ok_at": "2026-12-08T14:25:15.333Z"
+      "last_ok_at": "2026-12-09T01:27:52.551Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "ok",
-      "items": 18,
+      "items": 13,
       "total": 100,
-      "last_ok_at": "2026-12-08T14:25:15.333Z"
+      "last_ok_at": "2026-12-09T01:27:52.551Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-08T14:25:15.333Z",
+      "fetched_at": "2026-12-09T01:27:52.551Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,26 @@
     }
   ],
   "items": [
+    {
+      "id": "7ee332b927ed",
+      "title": "Союз издателей попросил вернуть региональным редакциям право на пониженные ставки по УСН",
+      "summary": "Издатели печатной прессы попросили Госдуму и Минцифры принять меры, чтобы региональные СМИ снова могли претендовать на налоговую льготу.",
+      "url": "https://www.klerk.ru/buh/news/722530/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-08T17:46:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "658db7ae796b",
+      "title": "Самозанятые вместо сотрудников: риски переквалификации в 2027 году",
+      "summary": "Самозанятые вместо штата допустимы, только если это реальный подряд. Если ФНС увидит в них сотрудников, компании доначислят НДФЛ и взносы и оштрафуют ее. Ниже даны признаки подмены и способы…",
+      "url": "https://www.klerk.ru/buh/articles/722640/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-08T13:59:06.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "0d83e78c2cbc",
       "title": "Напоминание: успейте подать заявление на патент до 16 декабря 2026 года",
@@ -179,26 +199,6 @@
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
       "published_at": "2026-12-08T10:45:50.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "81a9664b6f8b",
-      "title": "Эксперт: статус ИП и честная уплата налогов не защитят от штрафа за бизнес в частном доме",
-      "summary": "Статус самозанятого и уплата налогов не гарантируют, что работа из частного дома законна. Отсутствие вывески тоже не поможет, если инспекторы увидят в жилье полноценный салон красоты, магазин или…",
-      "url": "https://www.klerk.ru/buh/news/722508/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-08T10:42:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "f13cfca01d82",
-      "title": "Социальный фонд назвал средний размер больничного для самозанятых",
-      "summary": "Право на пособие возникает после шести месяцев уплаты взносов по программе добровольного страхования. Доход самозанятого на размер выплаты не влияет.",
-      "url": "https://www.klerk.ru/buh/news/722602/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-08T10:20:53.000Z",
       "topic": "taxes"
     },
     {
