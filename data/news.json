@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:42:30.186Z",
+  "updated_at": "2026-12-10T05:58:39.468Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 0,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "ok",
       "items": 1,
       "total": 3,
-      "last_ok_at": "2026-12-09T16:42:30.186Z"
+      "last_ok_at": "2026-12-10T05:58:39.468Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "ok",
       "items": 13,
       "total": 50,
-      "last_ok_at": "2026-12-09T16:42:30.186Z"
+      "last_ok_at": "2026-12-10T05:58:39.468Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
-      "status": "empty",
-      "items": 0,
-      "total": 30,
-      "last_ok_at": "2026-12-09T16:42:30.186Z"
+      "fetched_at": "2026-12-10T05:58:39.468Z",
+      "status": "ok",
+      "items": 2,
+      "total": 29,
+      "last_ok_at": "2026-12-10T05:58:39.468Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "ok",
       "items": 5,
       "total": 60,
-      "last_ok_at": "2026-12-09T16:42:30.186Z"
+      "last_ok_at": "2026-12-10T05:58:39.468Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "ok",
       "items": 1,
       "total": 108,
-      "last_ok_at": "2026-12-09T16:42:30.186Z"
+      "last_ok_at": "2026-12-10T05:58:39.468Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "ok",
       "items": 8,
       "total": 50,
-      "last_ok_at": "2026-12-09T16:42:30.186Z"
+      "last_ok_at": "2026-12-10T05:58:39.468Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "ok",
       "items": 1,
       "total": 30,
-      "last_ok_at": "2026-12-09T16:42:30.186Z"
+      "last_ok_at": "2026-12-10T05:58:39.468Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "ok",
       "items": 13,
       "total": 100,
-      "last_ok_at": "2026-12-09T16:42:30.186Z"
+      "last_ok_at": "2026-12-10T05:58:39.468Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-09T16:42:30.186Z",
+      "fetched_at": "2026-12-10T05:58:39.468Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,46 @@
     }
   ],
   "items": [
+    {
+      "id": "cac8a7b2a0b1",
+      "title": "НДФЛ с подарков от родственников: дело Верховного суда в пользу ИП. Что изменилось в 2026 году",
+      "summary": "В апреле 2026 года Верховный суд окончательно поставил точку в многолетнем споре о налогах при дарении внутри семьи. Экономколлегия отменила доначисление НДФЛ почти на 2,5 млн ₽ предпринимательнице…",
+      "url": "https://www.klerk.ru/buh/articles/722907/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-10T05:22:40.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "7383cbdf2ac1",
+      "title": "Конкурс «А:Старт» в Новосибирске выбрал лучшие проекты с искусственным интеллектом",
+      "summary": "Со знаниями десятков справочников из разных областей, логикой, как у таможенного юриста, и высокой скоростью — и это ещё неполный набор характеристик электронного эксперта-таможенника, рассказывает…",
+      "url": "https://www.nsktv.ru/news/education/konkurs_a_start_v_novosibirske_vybral_luchshie_proekty_s_iskusstvennym_intellektom/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-10T05:10:15.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "a08dc7c5143f",
+      "title": "Новосибирский оперный театр адаптировал балет для незрячих зрителей",
+      "summary": "Кристина Томина — незрячая с рождения певица и композитор. На «Лебединое озеро» она пришла впервые: слушать, представлять, вдохновляться и, возможно, найти идею для мюзикла, который давно мечтает…",
+      "url": "https://www.nsktv.ru/news/kultura_i_iskusstvo/novosibirskiy_opernyy_teatr_adaptiroval_balet_dlya_nezryachikh_zriteley/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-10T05:09:12.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "eeb76808e6f9",
+      "title": "Дракона можно победить: отбили претензию по «миграции» на УСН без доначислений",
+      "summary": "Истории с проверками налоговых мигрантов сейчас на слуху - переездов было много, и внимание инспекций к ним закономерно выросло. Но «миграция» в глазах налоговой - не приговор и не повод сразу…",
+      "url": "https://www.klerk.ru/user/2088604/722890/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-09T17:03:48.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "2e7e24b6953b",
       "title": "Самозанятым станет сложнее брать займы в МФО из-за новых правил Центробанка",
@@ -182,16 +222,6 @@
       "topic": "taxes"
     },
     {
-      "id": "05548d3b608c",
-      "title": "Заявление на патент с 1 января нужно подать до 16 декабря 2026 года",
-      "summary": "Для перехода на ПСН с начала 2027 года ИП должен направить в налоговую заявление по форме КНД 1150010. Общий срок подачи — не позднее чем за 10 рабочих дней до начала применения спецрежима.",
-      "url": "https://www.klerk.ru/buh/news/722788/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-09T13:13:00.000Z",
-      "topic": "taxes"
-    },
-    {
       "id": "a8f962577e12",
       "title": "Снежный бал и фестиваль скульптур пройдут в Новосибирске",
       "summary": "Новосибирцев ждут несколько крупных зимних мероприятий в первые дни января.",
@@ -210,16 +240,6 @@
       "source_url": "https://nsknews.info/",
       "published_at": "2026-12-09T11:45:32.000Z",
       "topic": "city"
-    },
-    {
-      "id": "c9ed143ae6df",
-      "title": "Переход с УСН с НДС 5% на ОСНО: действует ли запрет на смену ставки в течение 12 кварталов",
-      "summary": "Запрет на смену пониженной ставки НДС касается только тех, кто остается на упрощенке.",
-      "url": "https://www.klerk.ru/buh/news/722269/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-09T11:22:00.000Z",
-      "topic": "taxes"
     },
     {
       "id": "369cc9f7c76f",
@@ -400,26 +420,6 @@
       "source_url": "https://www.nalog.gov.ru/rn54/",
       "published_at": "2026-12-03T16:00:26.000Z",
       "topic": "taxes"
-    },
-    {
-      "id": "eb15bb5b198a",
-      "title": "Предприниматели Новосибирской области получили высокую оценку от Госдумы",
-      "summary": "Во встрече также приняли участие представители исполнительной власти региона и предприниматели. «Вы передовики по ряду направлений в сфере развития малого и среднего предпринимательства. Не только…",
-      "url": "https://www.nsktv.ru/news/ekonomika_i_biznes/predprinimateli_novosibirskoy_oblasti_poluchili_vysokuyu_otsenku_ot_gosdumy/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-03T05:31:04.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "3653fc11c7df",
-      "title": "Новосибирский театр представит современную версию балета «Щелкунчик»",
-      "summary": "По её словам, «Щелкунчик» — это мир сказки, знакомый каждому. Музыкальное сопровождение новой постановки создала лауреат премии ТЭФИ Ульяна Стратоницкая. Композитор с классическим академическим…",
-      "url": "https://www.nsktv.ru/news/kultura_i_iskusstvo/novosibirskiy_teatr_predstavit_sovremennuyu_versiyu_baleta_shchelkunchik_2/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-03T05:00:00.000Z",
-      "topic": "city"
     },
     {
       "id": "5a71a805024e",
