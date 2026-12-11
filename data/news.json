@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:09:39.164Z",
+  "updated_at": "2026-12-11T07:49:40.370Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 1,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "empty",
       "items": 0,
-      "total": 1,
-      "last_ok_at": "2026-12-10T18:09:39.164Z"
+      "total": 2,
+      "last_ok_at": "2026-12-11T07:49:40.370Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "ok",
       "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-10T18:09:39.164Z"
+      "last_ok_at": "2026-12-11T07:49:40.370Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
-      "status": "ok",
-      "items": 2,
-      "total": 30,
+      "fetched_at": "2026-12-11T07:49:40.370Z",
+      "status": "error",
+      "items": 0,
+      "error": "ответ не похож на RSS/Atom",
       "last_ok_at": "2026-12-10T18:09:39.164Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "ok",
-      "items": 4,
+      "items": 5,
       "total": 60,
-      "last_ok_at": "2026-12-10T18:09:39.164Z"
+      "last_ok_at": "2026-12-11T07:49:40.370Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "ok",
       "items": 4,
-      "total": 108,
-      "last_ok_at": "2026-12-10T18:09:39.164Z"
+      "total": 105,
+      "last_ok_at": "2026-12-11T07:49:40.370Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "ok",
       "items": 8,
       "total": 50,
-      "last_ok_at": "2026-12-10T18:09:39.164Z"
+      "last_ok_at": "2026-12-11T07:49:40.370Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
-      "status": "error",
-      "items": 0,
-      "error": "The operation was aborted due to timeout",
-      "last_ok_at": "2026-12-10T05:58:39.468Z"
+      "fetched_at": "2026-12-11T07:49:40.370Z",
+      "status": "ok",
+      "items": 1,
+      "total": 30,
+      "last_ok_at": "2026-12-11T07:49:40.370Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "ok",
       "items": 11,
       "total": 100,
-      "last_ok_at": "2026-12-10T18:09:39.164Z"
+      "last_ok_at": "2026-12-11T07:49:40.370Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-10T18:09:39.164Z",
+      "fetched_at": "2026-12-11T07:49:40.370Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -132,6 +132,66 @@
   ],
   "items": [
     {
+      "id": "26124470e6cf",
+      "title": "Готовность детского реабилитационного центра под Новосибирском превысила 60%",
+      "summary": "Сдать в эксплуатацию комплекс зданий федерального реабилитационного центра для детей на берегу Бердского залива планируют в следующем году. Об этом корреспонденту «НН» сообщили в пресс-службе ППК…",
+      "url": "https://nsknews.info/news/gotovnost-detskogo-reabilitacionnogo-centra-pod-novosibirskom-prevysila-60",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-11T07:36:52.000Z",
+      "topic": "industry"
+    },
+    {
+      "id": "1e4bc6789a57",
+      "title": "Как зарегистрировать товарный знак в 2027 году: проверка названия, заявка в Роспатент и расчет пошлин",
+      "summary": "Предприниматель открывает кофейню. Название свободно в его городе, домен куплен, дизайнер нарисовал логотип. Можно заказывать вывеску? Прежде стоит проверить две вещи: не подал ли кто-то заявку на…",
+      "url": "https://www.klerk.ru/blogs/roskom24/722989/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-11T07:05:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "0577fc17b0e1",
+      "title": "Торговля в 2027 году: налоги дорожают, патент сужается, а «Честный знак» добирает полки. Часть 1",
+      "summary": "С 1 января 2027 года торговый бизнес ждет сразу три удара. Разбираем, что именно меняется и что нужно успеть до конца декабря.",
+      "url": "https://www.klerk.ru/user/2538565/723133/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-11T06:51:07.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "820e685e09db",
+      "title": "Запрет на регистрацию ИП: налоговая проверит вас автоматически и откажет одним сообщением, если…",
+      "summary": "С 4 августа 2026 года налоговая не пропустит в ИП граждан из нового списка Минюста. ФНС сверяет каждого заявителя с базой ограничений еще до рассмотрения документов — и при совпадении выдает отказ…",
+      "url": "https://www.klerk.ru/buh/articles/723098/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-11T06:10:39.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "973ad74326b3",
+      "title": "Обновленная методика оценки финансово-хозяйственного состояния юрлиц и ИП: налоговая меняет правила — что нужно знать бизнесу до января 2027 года",
+      "summary": "ФНС пересобрала систему оценки бизнеса. С 1 января 2026 года анализ финансово-хозяйственной деятельности компаний и предпринимателей стал официальной процедурой с законом и методикой, а в конце…",
+      "url": "https://www.klerk.ru/buh/articles/723102/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-11T05:56:43.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "c36d245a727b",
+      "title": "Более половины отельеров, работавших на патенте, отказались от него в 2026 году",
+      "summary": "Снижение лимита доходов для применения ПСН привело к массовому переходу гостиничного бизнеса на другие налоговые режимы. Предприниматели столкнулись с ростом налоговой и административной нагрузки.",
+      "url": "https://www.klerk.ru/buh/news/723112/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-11T05:41:01.000Z",
+      "topic": "taxes"
+    },
+    {
       "id": "88c6412b9193",
       "title": "Не получается зарегистрировать на новое ООО ранее снятую с учета ККТ: инструкция от ФНС",
       "summary": "Чтобы зарегистрировать снятую с учета кассу на другое юрлицо, нужно подать отчет о закрытии фискального накопителя.",
@@ -139,56 +199,6 @@
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
       "published_at": "2026-12-10T14:42:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "00418bc9b2a0",
-      "title": "Самозанятый дважды оплатил налог в приложении «Мой налог»: в ФНС объяснили, что будет с деньгами",
-      "summary": "Налоговики рассказали, вернут ли деньги на карту.",
-      "url": "https://www.klerk.ru/buh/news/722883/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-10T13:42:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "52e878847c7d",
-      "title": "Бизнесу рекомендовали ограничить работу с одним самозанятым 60 часами в месяц",
-      "summary": "Ограничение предлагается применять шесть месяцев подряд по отдельным видам деятельности. Рекомендации не имеют статуса нормативного правового акта.",
-      "url": "https://www.klerk.ru/buh/news/722963/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-10T13:37:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "e1def47e14d0",
-      "title": "Налоги-2027: патент рушится, штрафы ×14. Сколько денег потеряет бизнес при тех же оборотах",
-      "summary": "В 2027 году налоги вырастут даже при стабильных оборотах. Лимит патента снижен до 15 млн ₽, штрафы умножились на 14, а НДФЛ собственников пересчитают. Читайте чек-лист: как бизнесу законно…",
-      "url": "https://www.klerk.ru/user/1963286/723037/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-10T13:16:16.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "6ef97b710dc3",
-      "title": "Сверка ЕНС до 30 декабря и порог УСН 20 млн рублей: чек-лист бухгалтера сети на 2027 год",
-      "summary": "Практический разбор для бухгалтеров и финансовых директоров сетевых компаний: закрытие налоговых расчетов до 30 декабря, проверка признаков дробления при обмене данными с маркетплейсами и подготовка…",
-      "url": "https://www.klerk.ru/user/2721617/723014/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-10T11:17:02.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "239c0100d953",
-      "title": "Общепит-2027: Патент, АУСН и НДС 5%: три развилки, на которых общепит теряет деньги в 2027 году. Часть 4",
-      "summary": "Почему на АУСН нельзя перейти с патента «параллельно», а со спецставки НДС не вернуться на льготу в середине года.",
-      "url": "https://www.klerk.ru/user/2538565/722997/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-10T10:18:38.000Z",
       "topic": "taxes"
     },
     {
@@ -339,16 +349,6 @@
       "source_name": "Новосибирские новости",
       "source_url": "https://nsknews.info/",
       "published_at": "2026-12-08T12:30:00.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "f43ad626a137",
-      "title": "«Железные скрипки» станцевали для новосибирцев на Белом фестивале",
-      "summary": "«Танцы с саксофоном» устроили на Белом фестивале в филармонии. Музыканты увлекли публику в настоящий экскурс во времени и продемонстрировали, на что способны их инструменты.",
-      "url": "https://nsknews.info/news/zeleznye-skripki-stancevali-dlia-novosibircev-na-belom-festivale",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-08T07:45:00.000Z",
       "topic": "city"
     },
     {
