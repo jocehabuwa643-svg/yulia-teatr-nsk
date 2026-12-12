@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T19:32:29.821Z",
+  "updated_at": "2026-12-12T07:52:49.257Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 1,
+  "sources_failed": 2,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,7 +11,7 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "error",
       "items": 0,
       "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
@@ -21,71 +21,71 @@
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "ok",
       "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-11T19:32:29.821Z"
+      "last_ok_at": "2026-12-12T07:52:49.257Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "ok",
-      "items": 5,
+      "items": 6,
       "total": 29,
-      "last_ok_at": "2026-12-11T19:32:29.821Z"
+      "last_ok_at": "2026-12-12T07:52:49.257Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "ok",
       "items": 7,
       "total": 60,
-      "last_ok_at": "2026-12-11T19:32:29.821Z"
+      "last_ok_at": "2026-12-12T07:52:49.257Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "ok",
-      "items": 4,
+      "items": 2,
       "total": 104,
-      "last_ok_at": "2026-12-11T19:32:29.821Z"
+      "last_ok_at": "2026-12-12T07:52:49.257Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "ok",
       "items": 8,
       "total": 50,
-      "last_ok_at": "2026-12-11T19:32:29.821Z"
+      "last_ok_at": "2026-12-12T07:52:49.257Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
-      "status": "ok",
-      "items": 1,
-      "total": 30,
+      "fetched_at": "2026-12-12T07:52:49.257Z",
+      "status": "error",
+      "items": 0,
+      "error": "The operation was aborted due to timeout",
       "last_ok_at": "2026-12-11T19:32:29.821Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "ok",
-      "items": 8,
+      "items": 10,
       "total": 100,
-      "last_ok_at": "2026-12-11T19:32:29.821Z"
+      "last_ok_at": "2026-12-12T07:52:49.257Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-11T19:32:29.821Z",
+      "fetched_at": "2026-12-12T07:52:49.257Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,56 @@
     }
   ],
   "items": [
+    {
+      "id": "33d11671ecfb",
+      "title": "На самозанятость не прожить — более половины активных плательщиков НПД зарабатывают по 12 тысяч рублей",
+      "summary": "Среднемесячный доход плательщика НПД составляет 32 тыс. рублей. Для многих самозанятость остается дополнительным, а не единственным источником заработка.",
+      "url": "https://www.klerk.ru/buh/news/722759/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-12T07:12:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "288e7961b5ee",
+      "title": "Фильм о создателе Академгородка получил награду фестиваля «Зимний»",
+      "summary": "Фильм отметили в номинации «Лучшее визуальное решение».",
+      "url": "https://nsk.aif.ru/culture/film-o-sozdatele-akademgorodka-poluchil-nagradu-festivalya-zimniy",
+      "source_name": "АиФ-Новосибирск",
+      "source_url": "https://nsk.aif.ru/",
+      "published_at": "2026-12-12T06:47:06.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "a62c3a27946f",
+      "title": "В Новосибирской области нашли мастерскую неизвестной древней культуры",
+      "summary": "Археологи завершили полевой сезон. В этом году раскопки на севере Новосибирской области преподнесли сюрприз. Впервые здесь обнаружена бронзолитейная мастерская. Результаты первых исследований…",
+      "url": "https://www.nsktv.ru/news/obshchestvo/v_novosibirskoy_oblasti_nashli_masterskuyu_neizvestnoy_drevney_kultury/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-12T06:20:32.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "d8888488c061",
+      "title": "Патент отменяется? 10 шагов, которые ИП нужно сделать до конца декабря, чтобы не потерять деньги при переходе с ПСН в 2027 году",
+      "summary": "Переход с патента на УСН или АУСН — это не просто смена налогового режима. Это пересчет доходов, расходов, НДС, страховых взносов и обязательств перед покупателями. Одна ошибка в переходных…",
+      "url": "https://www.klerk.ru/user/1992102/723315/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-12T06:15:37.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "74b83962c44c",
+      "title": "Фильм об академике Лаврентьеве взял приз на кинофестивале «Зимний»",
+      "summary": "В число победителей Российского открытого кинофестиваля авторского кино «Зимний» вошла картина «Самая умная улица в мире» (12+), рассказывающая историю основателя новосибирского Академгородка…",
+      "url": "https://nsknews.info/news/film-ob-akademike-lavrenteve-vzial-priz-na-kinofestivale-zimnii",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-12T03:38:10.000Z",
+      "topic": "city"
+    },
     {
       "id": "a3fa4d720259",
       "title": "Путин поддержал продление ставки страховых взносов 7,6% для НКО",
@@ -190,26 +240,6 @@
       "source_url": "https://portal-kultura.ru/",
       "published_at": "2026-12-11T12:23:41.000Z",
       "topic": "industry"
-    },
-    {
-      "id": "7b0c88356537",
-      "title": "ООО на АУСН и работа с нерезидентом. Дайджест КУБа за 11 декабря 2026",
-      "summary": "Обсуждаем работу ООО на АУСН с нерезидентом, протокол СФР по ГПХ, вызов в налоговую по УСН и вывод маркированного товара из оборота.",
-      "url": "https://www.klerk.ru/buh/articles/723233/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-11T12:15:21.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "809f7d076120",
-      "title": "Трудовых мигрантов с аннулированным патентом обяжут покинуть РФ в течение 15 дней: изменения в 2027 г.",
-      "summary": "Работодатель по-прежнему должен будет уведомить МВД о прекращении трудового договора с иностранцем.",
-      "url": "https://www.klerk.ru/system/news/723229/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-11T11:47:07.000Z",
-      "topic": "taxes"
     },
     {
       "id": "9deeec33fc14",
@@ -300,16 +330,6 @@
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-12-10T10:07:38.000Z",
       "topic": "grants"
-    },
-    {
-      "id": "360b159c9c9f",
-      "title": "Сюрпризы года обсуждают на форуме предпринимателей в Новосибирске",
-      "summary": "Более 400 предпринимателей обсудили актуальные вопросы с представителями городской власти. На традиционном форуме подвели итоги года и поговорил о том, чего ждать в будущем.",
-      "url": "https://nsknews.info/news/siurprizy-goda-obsuzdaiut-na-forume-predprinimatelei-v-novosibirske",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-10T09:59:00.000Z",
-      "topic": "city"
     },
     {
       "id": "32840964dc57",
@@ -432,16 +452,6 @@
       "topic": "culture"
     },
     {
-      "id": "3f58478f32a8",
-      "title": "В театрах Новосибирска нашли кофе за 139 и 450 рублей",
-      "summary": "Поход в театр в Новосибирске может потребовать дополнительных расходов не только на билеты, но и на посещение буфета.",
-      "url": "https://nsk.aif.ru/society/v-teatrah-novosibirska-nashli-kofe-za-139-i-450-rubley",
-      "source_name": "АиФ-Новосибирск",
-      "source_url": "https://nsk.aif.ru/",
-      "published_at": "2026-12-06T07:15:52.000Z",
-      "topic": "city"
-    },
-    {
       "id": "e48a0df212ce",
       "title": "Ловушка похвалы: психолог Рюмина рассказала новосибирцам, чем опасна культура сравнения детей",
       "summary": "Чаще всего сегодня родители хвалят ребенка за результат, обесценивая процесс его достижения Сообщение Ловушка похвалы: психолог Рюмина рассказала новосибирцам, чем опасна культура сравнения детей…",
@@ -450,16 +460,6 @@
       "source_url": "https://infopro54.ru/category/news/society/culture/",
       "published_at": "2026-12-04T09:00:35.000Z",
       "topic": "culture"
-    },
-    {
-      "id": "aec826cb66e1",
-      "title": "Новосибирский музыкальный театр показал новую версию балета «Щелкунчик»",
-      "summary": "Знакомые сцены волшебной истории наполняет проникновенный вокал. Партию Мари исполняет Алина Шайхеева. Солистка признаётся, что всегда хотела танцевать. И сейчас, даря голос одной из самых…",
-      "url": "https://www.nsktv.ru/news/kultura_i_iskusstvo/novosibirskiy_muzykalnyy_teatr_pokazal_novuyu_versiyu_baleta_shchelkunchik/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-04T06:57:17.000Z",
-      "topic": "city"
     },
     {
       "id": "564b98c65b59",

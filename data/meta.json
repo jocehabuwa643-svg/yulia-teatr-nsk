@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-11T19:32:34.482Z",
+  "generated_at": "2026-12-12T07:53:01.793Z",
   "project": "Бизнес-помощник Юлии · детский театр и студия, Новосибирск",
   "data_files": [
     "rates.json",
@@ -37,5 +37,5 @@
     }
   },
   "source_of_truth": "https://github.com/jocehabuwa643-svg/yulia-teatr-nsk",
-  "checked_at": "2026-12-11T19:32:34.482Z"
+  "checked_at": "2026-12-12T07:53:01.793Z"
 }
