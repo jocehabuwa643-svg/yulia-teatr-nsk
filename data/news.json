@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:06:37.878Z",
+  "updated_at": "2026-12-13T17:41:14.685Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 1,
@@ -11,7 +11,7 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "error",
       "items": 0,
       "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
@@ -21,71 +21,71 @@
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "ok",
       "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-13T06:06:37.878Z"
+      "last_ok_at": "2026-12-13T17:41:14.685Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "ok",
       "items": 6,
       "total": 29,
-      "last_ok_at": "2026-12-13T06:06:37.878Z"
+      "last_ok_at": "2026-12-13T17:41:14.685Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "ok",
-      "items": 7,
+      "items": 8,
       "total": 60,
-      "last_ok_at": "2026-12-13T06:06:37.878Z"
+      "last_ok_at": "2026-12-13T17:41:14.685Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "ok",
       "items": 2,
       "total": 101,
-      "last_ok_at": "2026-12-13T06:06:37.878Z"
+      "last_ok_at": "2026-12-13T17:41:14.685Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "ok",
       "items": 8,
       "total": 50,
-      "last_ok_at": "2026-12-13T06:06:37.878Z"
+      "last_ok_at": "2026-12-13T17:41:14.685Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "ok",
       "items": 1,
       "total": 30,
-      "last_ok_at": "2026-12-13T06:06:37.878Z"
+      "last_ok_at": "2026-12-13T17:41:14.685Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "ok",
-      "items": 10,
+      "items": 5,
       "total": 100,
-      "last_ok_at": "2026-12-13T06:06:37.878Z"
+      "last_ok_at": "2026-12-13T17:41:14.685Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-13T06:06:37.878Z",
+      "fetched_at": "2026-12-13T17:41:14.685Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -199,6 +199,16 @@
       "source_name": "Новосибирские новости",
       "source_url": "https://nsknews.info/",
       "published_at": "2026-12-12T03:38:10.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "1fd05c082c11",
+      "title": "Социальный театр учит новосибирских подростков справляться с травлей",
+      "summary": "С 6 по 10 января в Новосибирске пройдёт интенсив для подростков, посвящённый буллингу, непониманию в семье и социальной изоляции. Разбираться с этими острыми проблемами участники будут с помощью…",
+      "url": "https://nsknews.info/news/scena-protiv-bullinga-novosibirskix-podrostkov-naucat-spravliatsia-s-travlei",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-12T02:35:54.000Z",
       "topic": "city"
     },
     {
@@ -290,16 +300,6 @@
       "source_url": "https://www.nsktv.ru/",
       "published_at": "2026-12-11T07:39:11.000Z",
       "topic": "city"
-    },
-    {
-      "id": "26124470e6cf",
-      "title": "Готовность детского реабилитационного центра под Новосибирском превысила 60%",
-      "summary": "Сдать в эксплуатацию комплекс зданий федерального реабилитационного центра для детей на берегу Бердского залива планируют в следующем году. Об этом корреспонденту «НН» сообщили в пресс-службе ППК…",
-      "url": "https://nsknews.info/news/gotovnost-detskogo-reabilitacionnogo-centra-pod-novosibirskom-prevysila-60",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-11T07:36:52.000Z",
-      "topic": "industry"
     },
     {
       "id": "3120acdac999",
