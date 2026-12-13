@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:11:23.895Z",
+  "updated_at": "2026-12-13T06:06:37.878Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 1,
@@ -11,7 +11,7 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "error",
       "items": 0,
       "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
@@ -21,71 +21,71 @@
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "ok",
       "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-12T18:11:23.895Z"
+      "last_ok_at": "2026-12-13T06:06:37.878Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "ok",
       "items": 6,
       "total": 29,
-      "last_ok_at": "2026-12-12T18:11:23.895Z"
+      "last_ok_at": "2026-12-13T06:06:37.878Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "ok",
       "items": 7,
       "total": 60,
-      "last_ok_at": "2026-12-12T18:11:23.895Z"
+      "last_ok_at": "2026-12-13T06:06:37.878Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "ok",
       "items": 2,
-      "total": 103,
-      "last_ok_at": "2026-12-12T18:11:23.895Z"
+      "total": 101,
+      "last_ok_at": "2026-12-13T06:06:37.878Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "ok",
       "items": 8,
       "total": 50,
-      "last_ok_at": "2026-12-12T18:11:23.895Z"
+      "last_ok_at": "2026-12-13T06:06:37.878Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "ok",
       "items": 1,
       "total": 30,
-      "last_ok_at": "2026-12-12T18:11:23.895Z"
+      "last_ok_at": "2026-12-13T06:06:37.878Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "ok",
-      "items": 8,
+      "items": 10,
       "total": 100,
-      "last_ok_at": "2026-12-12T18:11:23.895Z"
+      "last_ok_at": "2026-12-13T06:06:37.878Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-12T18:11:23.895Z",
+      "fetched_at": "2026-12-13T06:06:37.878Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,26 @@
     }
   ],
   "items": [
+    {
+      "id": "faaaee9ffe8b",
+      "title": "ФНС запретила ИП на УСН учитывать старые убытки при расчете 1% свыше 300 тысяч рублей",
+      "summary": "При расчете страховых взносов по ставке 1% с дохода свыше 300 000 рублей можно учесть только расходы текущего года. Перенесенные убытки прошлых налоговых периодов доход не уменьшают.",
+      "url": "https://www.klerk.ru/buh/news/723314/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-13T05:14:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "2fa16703491f",
+      "title": "Проверки НКО в 2027 году: что проверяет Минюст и как подготовиться",
+      "summary": "Минюст России опубликовал план проверок некоммерческих организаций на 2027 год. Для руководителей и бухгалтеров НКО это повод провести внутренний аудит, оценить состояние документооборота и…",
+      "url": "https://www.klerk.ru/user/2710215/723364/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-12T20:29:24.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "33d11671ecfb",
       "title": "На самозанятость не прожить — более половины активных плательщиков НПД зарабатывают по 12 тысяч рублей",
@@ -209,26 +229,6 @@
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
       "published_at": "2026-12-11T13:12:07.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "b22f38f0b1dc",
-      "title": "При упрощенной идентификации для электронных средств платежа будут требовать ИНН с 2027 г.",
-      "summary": "Поправка усилит механизмы проверки личности, а также борьбы с отмыванием денег и финансированием терроризма.",
-      "url": "https://www.klerk.ru/system/news/723236/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-11T12:49:28.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "4fc69a875756",
-      "title": "Пониженные ставки по УСН в 2027 году: почему продленная регионом льгота может не сработать",
-      "summary": "С 2027 года региональные законы о пониженных ставках по УСН действуют только в части, которая не противоречит Налоговому кодексу. Рассказываю, почему из-за этого бюджет на следующий год может…",
-      "url": "https://www.klerk.ru/user/2703681/723234/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-11T12:45:45.000Z",
       "topic": "taxes"
     },
     {
