@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T07:29:50.999Z",
+  "updated_at": "2026-12-16T14:22:18.110Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 3,
+  "sources_failed": 1,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,7 +11,7 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "error",
       "items": 0,
       "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
@@ -21,71 +21,71 @@
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-16T07:29:50.999Z"
+      "last_ok_at": "2026-12-16T14:22:18.110Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
-      "status": "error",
-      "items": 0,
-      "error": "Вести Новосибирск: таймаут 10000 мс",
-      "last_ok_at": "2026-12-15T23:04:28.646Z"
+      "fetched_at": "2026-12-16T14:22:18.110Z",
+      "status": "ok",
+      "items": 4,
+      "total": 30,
+      "last_ok_at": "2026-12-16T14:22:18.110Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "ok",
-      "items": 4,
+      "items": 1,
       "total": 60,
-      "last_ok_at": "2026-12-16T07:29:50.999Z"
+      "last_ok_at": "2026-12-16T14:22:18.110Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "ok",
-      "items": 2,
+      "items": 3,
       "total": 110,
-      "last_ok_at": "2026-12-16T07:29:50.999Z"
+      "last_ok_at": "2026-12-16T14:22:18.110Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-16T07:29:50.999Z"
+      "last_ok_at": "2026-12-16T14:22:18.110Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
-      "status": "error",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
+      "status": "empty",
       "items": 0,
-      "error": "The operation was aborted due to timeout",
-      "last_ok_at": "2026-12-15T23:04:28.646Z"
+      "total": 30,
+      "last_ok_at": "2026-12-16T14:22:18.110Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "ok",
-      "items": 13,
+      "items": 5,
       "total": 100,
-      "last_ok_at": "2026-12-16T07:29:50.999Z"
+      "last_ok_at": "2026-12-16T14:22:18.110Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "fetched_at": "2026-12-16T14:22:18.110Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,66 @@
     }
   ],
   "items": [
+    {
+      "id": "ef5ec360d634",
+      "title": "Путин подписал закон об ускорении госзакупок и повышении порога котировок для МСП до 10 млн рублей",
+      "summary": "Новый закон ускоряет государственные и муниципальные закупки и сокращает сроки публикации ряда аукционов. Основные изменения вступают в силу со дня официального опубликования.",
+      "url": "https://www.klerk.ru/buh/news/724041/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-16T11:33:17.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "adfb7c39603b",
+      "title": "ИП без доходов должны до 28 декабря уплатить фиксированные взносы за 2026 год",
+      "summary": "Перечислить фиксированный платеж за 2026 год нужно не позднее 28 декабря. При доходе свыше 300 000 руб. предприниматели также платят дополнительный взнос.",
+      "url": "https://www.klerk.ru/buh/news/723988/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-16T10:53:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "2deb090c1347",
+      "title": "Рифат Сабитов отметил важность кибербезопасности для детей и молодёжи",
+      "summary": "В Москве состоялось ежегодное награждение лауреатов премии «Герои Рунета», учреждённой РОЦИТ. Заместитель генерального директора — руководитель регионального департамента ВГТРК, председатель…",
+      "url": "https://www.nsktv.ru/news/obshchestvo/rifat_sabitov_otmetil_vazhnost_kiberbezopasnosti_dlya_detey_i_molodyezhi/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-16T10:42:50.000Z",
+      "topic": "industry"
+    },
+    {
+      "id": "058b159ed0dd",
+      "title": "Новосибирцы потеряли сотни тысяч рублей, заказав кухни у предпринимателя",
+      "summary": "В Новосибирске покупатели мебели пытаются вернуть деньги за кухонные гарнитуры, которые так и не получили.",
+      "url": "https://nsk.aif.ru/society/novosibircy-poteryali-sotni-tysyach-rubley-zakazav-kuhni-u-predprinimatelya",
+      "source_name": "АиФ-Новосибирск",
+      "source_url": "https://nsk.aif.ru/",
+      "published_at": "2026-12-16T09:41:49.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "10876eb0069b",
+      "title": "11 самозанятых, 25 000 руб. и один общий бывший работодатель: новый индикатор риска от Минтруда. Выпуск № 147 подкаста «Налоговое утро»",
+      "summary": "12.12.2026 вступил в силу приказ Минтруда № 498н — новый перечень индикаторов риска нарушения трудового законодательства.",
+      "url": "https://www.klerk.ru/buh/news/723968/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-16T07:25:02.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "aba54c67a28e",
+      "title": "Налоги и взносы в строительстве в 2027 году: травматизм, УСН и кадастровая переоценка (часть 2)",
+      "summary": "С 1 января 2027 года строителей ждут сразу несколько налоговых перемен: взносы «на травматизм» переезжают в ФНС, региональные льготы по УСН для отрасли отменяются, а по всей стране пройдет…",
+      "url": "https://www.klerk.ru/user/2538565/723972/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-16T07:24:45.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "db7b5ca56df7",
       "title": "Бизнес освободили от НДС при оказании помощи в защите от беспилотников",
@@ -169,46 +229,6 @@
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
       "published_at": "2026-12-15T21:38:05.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "6459ac334370",
-      "title": "Турбизнес просит сделать исключение для работы с самозанятыми гидами",
-      "summary": "Российский союз туриндустрии (РСТ) пытается найти баланс.",
-      "url": "https://www.klerk.ru/user/theprikaz1700474593/723895/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-15T18:50:41.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "2fb93665e6cc",
-      "title": "Лимиты доходов по патентам на 2027 год, или кто сможет получить патент в 2027 году?",
-      "summary": "Важно: лимит доходов для работы без НДС в размере 20 миллионов ₽ заморозили до 2029 года включительно. Но это относится только к УСН. Не к патенту!",
-      "url": "https://www.klerk.ru/user/2204873/723893/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-15T18:14:28.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "9a405258d5a8",
-      "title": "Напоминание: до 25 декабря 2026 г. необходимо уплатить налог на АУСН за ноябрь",
-      "summary": "ФНС должна направить рассчитанную сумму к уплате до 15 декабря 2026 г.",
-      "url": "https://www.klerk.ru/system/news/723854/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-15T14:03:43.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "071087e26291",
-      "title": "МВД обновило порядок выдачи патентов трудовым мигрантам",
-      "summary": "Новый административный регламент начнет действовать с 17 декабря. Срок рассмотрения некоторых заявлений составит до 10 рабочих дней.",
-      "url": "https://www.klerk.ru/buh/news/723722/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-15T13:10:00.000Z",
       "topic": "taxes"
     },
     {
@@ -402,16 +422,6 @@
       "topic": "city"
     },
     {
-      "id": "3120acdac999",
-      "title": "Губернатор Новосибирской области исполнит детские мечты с «Ёлки желаний»",
-      "summary": "«Первое желание. Дмитрий, 12 лет. Живёт в Новосибирске. Хорошая мечта — мечтает о хоккейной клюшке. Отлично! Точно эту мечту поддержим», — отметил губернатор Новосибирской области Андрей Травников…",
-      "url": "https://www.nsktv.ru/news/obshchestvo/gubernator_novosibirskoy_oblasti_ispolnit_detskie_mechty_s_yelki_zhelaniy/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-11T04:37:25.000Z",
-      "topic": "city"
-    },
-    {
       "id": "f6ce05d7372f",
       "title": "ВТБ подвел итоги седьмого сезона программы именных грантов",
       "summary": "",
@@ -419,16 +429,6 @@
       "source_name": "АиФ-Новосибирск",
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-12-10T10:07:38.000Z",
-      "topic": "grants"
-    },
-    {
-      "id": "32840964dc57",
-      "title": "В Новосибирской области мигрантам ограничат работу в сфере охоты",
-      "summary": "Работодателям предстоит учитывать новые ограничения при найме иностранных сотрудников.",
-      "url": "https://nsk.aif.ru/society/v-novosibirskoy-oblasti-migrantam-ogranichat-rabotu-v-sfere-ohoty",
-      "source_name": "АиФ-Новосибирск",
-      "source_url": "https://nsk.aif.ru/",
-      "published_at": "2026-12-10T08:54:56.000Z",
       "topic": "grants"
     },
     {
