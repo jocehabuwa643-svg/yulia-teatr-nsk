@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T23:04:28.646Z",
+  "updated_at": "2026-12-16T07:29:50.999Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 1,
+  "sources_failed": 3,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,7 +11,7 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "error",
       "items": 0,
       "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
@@ -21,71 +21,71 @@
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "ok",
-      "items": 11,
+      "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-15T23:04:28.646Z"
+      "last_ok_at": "2026-12-16T07:29:50.999Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
-      "status": "ok",
-      "items": 5,
-      "total": 30,
+      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "status": "error",
+      "items": 0,
+      "error": "Вести Новосибирск: таймаут 10000 мс",
       "last_ok_at": "2026-12-15T23:04:28.646Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "ok",
       "items": 4,
       "total": 60,
-      "last_ok_at": "2026-12-15T23:04:28.646Z"
+      "last_ok_at": "2026-12-16T07:29:50.999Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "ok",
-      "items": 1,
-      "total": 108,
-      "last_ok_at": "2026-12-15T23:04:28.646Z"
+      "items": 2,
+      "total": 110,
+      "last_ok_at": "2026-12-16T07:29:50.999Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "ok",
-      "items": 9,
+      "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-15T23:04:28.646Z"
+      "last_ok_at": "2026-12-16T07:29:50.999Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
-      "status": "ok",
-      "items": 2,
-      "total": 30,
+      "fetched_at": "2026-12-16T07:29:50.999Z",
+      "status": "error",
+      "items": 0,
+      "error": "The operation was aborted due to timeout",
       "last_ok_at": "2026-12-15T23:04:28.646Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "ok",
-      "items": 12,
+      "items": 13,
       "total": 100,
-      "last_ok_at": "2026-12-15T23:04:28.646Z"
+      "last_ok_at": "2026-12-16T07:29:50.999Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-15T23:04:28.646Z",
+      "fetched_at": "2026-12-16T07:29:50.999Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,56 @@
     }
   ],
   "items": [
+    {
+      "id": "db7b5ca56df7",
+      "title": "Бизнес освободили от НДС при оказании помощи в защите от беспилотников",
+      "summary": "Новые нормы распространяются на правоотношения, возникшие с 1 октября 2026 года Сообщение Бизнес освободили от НДС при оказании помощи в защите от беспилотников появились сначала на Infopro54…",
+      "url": "https://infopro54.ru/news/biznes-osvobodili-ot-nds-pri-okazanii-pomoshhi-v-zashhite-ot-bespilotnikov/",
+      "source_name": "Infopro54 · бизнес",
+      "source_url": "https://infopro54.ru/category/news/biznes/probiznes/",
+      "published_at": "2026-12-16T04:30:05.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "f0a444c96fe1",
+      "title": "Молодежь потратила по Пушкинской карте более 10 млрд рублей с начала года",
+      "summary": "",
+      "url": "https://nsk.aif.ru/society/molodezh-potratila-po-pushkinskoy-karte-bolee-10-mlrd-rubley-s-nachala-goda",
+      "source_name": "АиФ-Новосибирск",
+      "source_url": "https://nsk.aif.ru/",
+      "published_at": "2026-12-16T03:30:30.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "9c16443489a8",
+      "title": "Новости законодательства: реклама в Telegram и YouTube, работа с самозанятыми, потребительская рассрочка, сведения из ЕГРЮЛ и коммерческая тайна",
+      "summary": "14 декабря ФАС России сообщила, что переходный период, в течение которого не применялись меры ответственности за распространение рекламы в Telegram и YouTube, заканчивается 31 декабря 2026 года.",
+      "url": "https://www.klerk.ru/user/2611990/723909/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-16T03:00:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "29bcb5426336",
+      "title": "УСН с НДС при пороге 20 млн или переход на АУСН до 31 декабря: методика расчета на 2027 год",
+      "summary": "Пошаговая методика расчета для бизнеса с выручкой от 20 до 60 млн рублей: помесячный КУДиР, точка равновесия НДС 5% и 22%, 10 ограничений АУСН по 17-ФЗ и комиссии эквайринга.",
+      "url": "https://www.klerk.ru/user/2742543/723917/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-15T21:38:05.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "6459ac334370",
+      "title": "Турбизнес просит сделать исключение для работы с самозанятыми гидами",
+      "summary": "Российский союз туриндустрии (РСТ) пытается найти баланс.",
+      "url": "https://www.klerk.ru/user/theprikaz1700474593/723895/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-15T18:50:41.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "2fb93665e6cc",
       "title": "Лимиты доходов по патентам на 2027 год, или кто сможет получить патент в 2027 году?",
@@ -159,36 +209,6 @@
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
       "published_at": "2026-12-15T13:10:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "5be3eadbf879",
-      "title": "ИП на УСН не смогут уменьшить доход для взносов на прошлые убытки",
-      "summary": "При расчете взносов 1% с дохода свыше 300 000 рублей учитываются расходы текущего года. Убытки прошлых налоговых периодов доход не уменьшают.",
-      "url": "https://www.klerk.ru/buh/news/723815/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-15T13:00:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "fbf4d6a8c472",
-      "title": "С 2027 года в выписках отразят непредставление деклараций по НДС упрощенцами",
-      "summary": "Новый критерий затронет плательщиков УСН, которые обязаны отчитываться по НДС. ФНС сопоставит налоговую отчетность с выручкой по данным ККТ.",
-      "url": "https://www.klerk.ru/buh/news/723632/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-15T12:50:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "59d7d077d2c0",
-      "title": "МСП с 20 сотрудниками могут заплатить на 99 468 рублей больше взносов в 2027 году",
-      "summary": "С 2027 года порог выплат для применения пониженного тарифа страховых взносов вырастет до 43 402,50 рубля в месяц. Нагрузка увеличится даже при неизменных окладах.",
-      "url": "https://www.klerk.ru/buh/news/723618/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-15T12:12:00.000Z",
       "topic": "taxes"
     },
     {
@@ -412,16 +432,6 @@
       "topic": "grants"
     },
     {
-      "id": "edcf97755d9d",
-      "title": "За год из Новосибирской области выдворили более 2 тысяч мигрантов",
-      "summary": "За 11 месяцев полицейские проверили 7 446 объектов и выявили почти 9 тысяч административных нарушений.",
-      "url": "https://nsk.aif.ru/society/za-god-iz-novosibirskoy-oblasti-vydvorili-bolee-2-tysyach-migrantov",
-      "source_name": "АиФ-Новосибирск",
-      "source_url": "https://nsk.aif.ru/",
-      "published_at": "2026-12-10T08:25:47.000Z",
-      "topic": "grants"
-    },
-    {
       "id": "ea2dff0e6304",
       "title": "В 2027 году гранты на творческие проекты получат 29 музыкальных и театральных коллективов",
       "summary": "",
@@ -519,16 +529,6 @@
       "source_name": "ФНС России (УФНС по Новосибирской области)",
       "source_url": "https://www.nalog.gov.ru/rn54/",
       "published_at": "2026-12-02T09:30:20.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "2f7893327c2b",
-      "title": "Изменения в законе о государственной регистрации юридических лиц и индивидуальных предпринимателей",
-      "summary": "",
-      "url": "https://www.nalog.gov.ru/rn54/news/tax_doc_news/16675910/",
-      "source_name": "ФНС России (УФНС по Новосибирской области)",
-      "source_url": "https://www.nalog.gov.ru/rn54/",
-      "published_at": "2026-12-02T03:17:01.000Z",
       "topic": "taxes"
     }
   ]
