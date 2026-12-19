@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:12:36.407Z",
+  "updated_at": "2026-12-19T19:20:30.679Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 1,
@@ -11,7 +11,7 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "error",
       "items": 0,
       "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
@@ -21,71 +21,71 @@
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-19T09:12:36.407Z"
+      "last_ok_at": "2026-12-19T19:20:30.679Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "ok",
       "items": 3,
-      "total": 27,
-      "last_ok_at": "2026-12-19T09:12:36.407Z"
+      "total": 30,
+      "last_ok_at": "2026-12-19T19:20:30.679Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "ok",
       "items": 8,
       "total": 60,
-      "last_ok_at": "2026-12-19T09:12:36.407Z"
+      "last_ok_at": "2026-12-19T19:20:30.679Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "empty",
       "items": 0,
       "total": 107,
-      "last_ok_at": "2026-12-19T09:12:36.407Z"
+      "last_ok_at": "2026-12-19T19:20:30.679Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-19T09:12:36.407Z"
+      "last_ok_at": "2026-12-19T19:20:30.679Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "ok",
       "items": 1,
       "total": 30,
-      "last_ok_at": "2026-12-19T09:12:36.407Z"
+      "last_ok_at": "2026-12-19T19:20:30.679Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "ok",
-      "items": 9,
+      "items": 8,
       "total": 100,
-      "last_ok_at": "2026-12-19T09:12:36.407Z"
+      "last_ok_at": "2026-12-19T19:20:30.679Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-19T09:12:36.407Z",
+      "fetched_at": "2026-12-19T19:20:30.679Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,26 @@
     }
   ],
   "items": [
+    {
+      "id": "b84dca3d986c",
+      "title": "Как открыть свою точку самозанятому в 2027 году и не попасть на штрафы за маркировку? Разбираем на реальных цифрах",
+      "summary": "Ко мне часто приходят мастера (кондитеры, бьюти-специалисты, ремесленники) с одним и тем же запросом: «Дома уже тесно, хочу снять помещение и встать на витрину, но боюсь ИП, проверок и маркировки»…",
+      "url": "https://www.klerk.ru/user/2720824/724608/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-19T12:46:04.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "70de99278739",
+      "title": "Число самозанятых в Подмосковье выросло на 19,3%",
+      "summary": "В регионе зарегистрировано около 1,3 млн плательщиков налога на профессиональный доход. С января по ноябрь 2026 года их число увеличилось более чем на 210,4 тыс.",
+      "url": "https://www.klerk.ru/buh/news/723791/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-19T12:00:00.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "23f6b355bbf3",
       "title": "Скидки за баллы на маркетплейсе уменьшают выручку для УСН, прибыли и НДС. Разбор письма ФНС № СД-36-3/10603@",
@@ -172,16 +192,6 @@
       "topic": "taxes"
     },
     {
-      "id": "7fc8be42df87",
-      "title": "Путин потребовал усилить контроль за интернет-торговлей и применением ККТ",
-      "summary": "Президент поручил доработать контроль за соблюдением торговых правил. К проверкам могут привлечь правоохранительные органы.",
-      "url": "https://www.klerk.ru/buh/news/724535/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-18T14:29:56.000Z",
-      "topic": "taxes"
-    },
-    {
       "id": "4a4904ba21e5",
       "title": "Масштабный фестиваль уличного искусства преобразит Новосибирск",
       "summary": "В следующем году Новосибирск ждёт настоящий художественный бум: город станет площадкой для крупного международного фестиваля стрит-арта. На улицы выйдут мастера из Беларуси, Бийска, Томска и других…",
@@ -190,16 +200,6 @@
       "source_url": "https://nsknews.info/",
       "published_at": "2026-12-18T14:12:50.000Z",
       "topic": "city"
-    },
-    {
-      "id": "ed436c7f5238",
-      "title": "️ С 1 января 2027 года вводят новые формы 1-ВЭД для организаций и ИП",
-      "summary": "Отчитываться о видах внешнеэкономической деятельности будут отдельно юридические лица и индивидуальные предприниматели.",
-      "url": "https://www.klerk.ru/system/news/724514/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-18T13:34:00.000Z",
-      "topic": "taxes"
     },
     {
       "id": "1e7747f981d3",
