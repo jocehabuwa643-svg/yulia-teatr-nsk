@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T09:22:32.706Z",
+  "updated_at": "2026-12-20T19:37:05.064Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 2,
+  "sources_failed": 1,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,7 +11,7 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "error",
       "items": 0,
       "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
@@ -21,71 +21,71 @@
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-20T09:22:32.706Z"
+      "last_ok_at": "2026-12-20T19:37:05.064Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "ok",
       "items": 4,
       "total": 30,
-      "last_ok_at": "2026-12-20T09:22:32.706Z"
+      "last_ok_at": "2026-12-20T19:37:05.064Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "ok",
       "items": 7,
       "total": 60,
-      "last_ok_at": "2026-12-20T09:22:32.706Z"
+      "last_ok_at": "2026-12-20T19:37:05.064Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "ok",
-      "items": 1,
-      "total": 102,
-      "last_ok_at": "2026-12-20T09:22:32.706Z"
+      "items": 2,
+      "total": 101,
+      "last_ok_at": "2026-12-20T19:37:05.064Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-20T09:22:32.706Z"
+      "last_ok_at": "2026-12-20T19:37:05.064Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
-      "status": "error",
-      "items": 0,
-      "error": "The operation was aborted due to timeout",
-      "last_ok_at": "2026-12-19T19:20:30.679Z"
+      "fetched_at": "2026-12-20T19:37:05.064Z",
+      "status": "ok",
+      "items": 1,
+      "total": 30,
+      "last_ok_at": "2026-12-20T19:37:05.064Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "ok",
-      "items": 10,
+      "items": 8,
       "total": 100,
-      "last_ok_at": "2026-12-20T09:22:32.706Z"
+      "last_ok_at": "2026-12-20T19:37:05.064Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "fetched_at": "2026-12-20T19:37:05.064Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,36 @@
     }
   ],
   "items": [
+    {
+      "id": "15ecb3cc06d7",
+      "title": "Прекращение статуса ИП накануне 2027 года: арест личных карт, взыскание по ст. 48 НК РФ и исполнительский сбор 12%",
+      "summary": "Малому бизнесу сейчас приходится непросто: на фоне роста издержек и очередного ужесточения правил в 2027 году многие решают закрыть ИП. Покажем на реальном примере с долгом 102 671 ₽ на УСН «Доходы…",
+      "url": "https://www.klerk.ru/user/2720824/724690/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-20T13:40:33.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "83b60fd9da3e",
+      "title": "Число самозанятых в Новосибирской области выросло до 425 тысяч",
+      "summary": "В УФНС говорят, что рост числа самозанятых означает, что всё больше людей работают легально.",
+      "url": "https://nsk.aif.ru/society/chislo-samozanyatyh-v-novosibirskoy-oblasti-vyroslo-do-425-tysyach",
+      "source_name": "АиФ-Новосибирск",
+      "source_url": "https://nsk.aif.ru/",
+      "published_at": "2026-12-20T12:54:29.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "b20f4c502de6",
+      "title": "Торговые центры обязаны расторгать договоры с нарушителями по ККТ — юрист разобрал сроки и критерии",
+      "summary": "Чтобы понять, затронут ли новые требования площадку, юристы советуют начать с двух цифр: площадь объекта от 3 000 кв. м и минимум десять разных арендаторов. Десять отделов одного продавца под это…",
+      "url": "https://www.klerk.ru/buh/news/724627/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-20T09:18:00.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "94d8959c6abd",
       "title": "Кредиты наличными получают лишь 10–12% самозанятых",
@@ -189,26 +219,6 @@
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
       "published_at": "2026-12-19T12:00:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "23f6b355bbf3",
-      "title": "Скидки за баллы на маркетплейсе уменьшают выручку для УСН, прибыли и НДС. Разбор письма ФНС № СД-36-3/10603@",
-      "summary": "Письмо ФНС от 01.12.2026 № СД-36-3/10603@: если продавец поручает маркетплейсу давать скидку за баллы, выручка для УСН, прибыли и НДС считается с цены со скидкой. Разбираем нормы, границы применения…",
-      "url": "https://www.klerk.ru/user/2733999/724587/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-19T07:58:43.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "e5132b78dce3",
-      "title": "ИП сняли с учета 10 декабря: почему взносы нужно заплатить раньше 28-го",
-      "summary": "Разбираем, как посчитать взносы за неполный декабрь, где взять дату снятия с учета и почему обычный срок уплаты здесь не подходит.",
-      "url": "https://www.klerk.ru/user/2558213/724545/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-19T06:00:00.000Z",
       "topic": "taxes"
     },
     {
@@ -419,16 +429,6 @@
       "source_name": "АиФ-Новосибирск",
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-12-12T06:47:06.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "ef882e1ddbe0",
-      "title": "В Новосибирске взыскали компенсацию за падение дерева на территории детсада",
-      "summary": "Такое решение суд принял по иску районной прокуратуры.",
-      "url": "https://nsk.aif.ru/society/v-novosibirske-vzyskali-kompensaciyu-za-padenie-dereva-na-territorii-detsada",
-      "source_name": "АиФ-Новосибирск",
-      "source_url": "https://nsk.aif.ru/",
-      "published_at": "2026-12-11T15:45:19.000Z",
       "topic": "city"
     },
     {
