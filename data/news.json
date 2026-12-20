@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T19:20:30.679Z",
+  "updated_at": "2026-12-20T09:22:32.706Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 1,
+  "sources_failed": 2,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,7 +11,7 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "error",
       "items": 0,
       "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
@@ -21,71 +21,71 @@
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-19T19:20:30.679Z"
+      "last_ok_at": "2026-12-20T09:22:32.706Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "ok",
-      "items": 3,
+      "items": 4,
       "total": 30,
-      "last_ok_at": "2026-12-19T19:20:30.679Z"
+      "last_ok_at": "2026-12-20T09:22:32.706Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "ok",
-      "items": 8,
+      "items": 7,
       "total": 60,
-      "last_ok_at": "2026-12-19T19:20:30.679Z"
+      "last_ok_at": "2026-12-20T09:22:32.706Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
-      "status": "empty",
-      "items": 0,
-      "total": 107,
-      "last_ok_at": "2026-12-19T19:20:30.679Z"
+      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "status": "ok",
+      "items": 1,
+      "total": 102,
+      "last_ok_at": "2026-12-20T09:22:32.706Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-19T19:20:30.679Z"
+      "last_ok_at": "2026-12-20T09:22:32.706Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
-      "status": "ok",
-      "items": 1,
-      "total": 30,
+      "fetched_at": "2026-12-20T09:22:32.706Z",
+      "status": "error",
+      "items": 0,
+      "error": "The operation was aborted due to timeout",
       "last_ok_at": "2026-12-19T19:20:30.679Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "ok",
-      "items": 8,
+      "items": 10,
       "total": 100,
-      "last_ok_at": "2026-12-19T19:20:30.679Z"
+      "last_ok_at": "2026-12-20T09:22:32.706Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-19T19:20:30.679Z",
+      "fetched_at": "2026-12-20T09:22:32.706Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,46 @@
     }
   ],
   "items": [
+    {
+      "id": "94d8959c6abd",
+      "title": "Кредиты наличными получают лишь 10–12% самозанятых",
+      "summary": "Главная причина отказов — нерегулярные доходы, которые не соответствуют банковским моделям оценки платежеспособности. У остальных заемщиков доля одобрений достигает 19–21%.",
+      "url": "https://www.klerk.ru/buh/news/724209/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-20T06:12:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "7993c952b851",
+      "title": "В Заельцовском районе Новосибирска провели новогодний праздник для особенных детей",
+      "summary": "На такие праздники в микрорайоне Стрижи приглашают целыми семьями, где воспитывают детей с ДЦП, ментальными нарушениями, другими отклонениями в развитии. Их объединяет местное дружное и очень…",
+      "url": "https://www.nsktv.ru/news/obshchestvo/v_zaeltsovskom_rayone_novosibirska_proveli_novogodniy_prazdnik_dlya_osobennykh_detey/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-20T05:02:00.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "b35c025898e4",
+      "title": "В Новосибирске подвели итоги года для малого бизнеса",
+      "summary": "По его словам, малой торговле пришлось тяжело из-за частых налоговых изменений.",
+      "url": "https://nsk.aif.ru/society/v-novosibirske-podveli-itogi-goda-dlya-malogo-biznesa",
+      "source_name": "АиФ-Новосибирск",
+      "source_url": "https://nsk.aif.ru/",
+      "published_at": "2026-12-19T23:10:00.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "ca592169f8be",
+      "title": "С НПД на УСН: пошаговая инструкция для ИП",
+      "summary": "Может ли ИП на НПД перейти на УСН «Доходы» в текущем году или только со следующего?",
+      "url": "https://www.klerk.ru/user/theprikaz1700474593/724617/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-19T18:33:00.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "b84dca3d986c",
       "title": "Как открыть свою точку самозанятому в 2027 году и не попасть на штрафы за маркировку? Разбираем на реальных цифрах",
@@ -169,26 +209,6 @@
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
       "published_at": "2026-12-19T06:00:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "73f9a6d9d14d",
-      "title": "Доход самозанятого за три месяца при расчете долговой нагрузки разделят на 12",
-      "summary": "Короткая история доходов может снизить сумму, которую банк учтет при выдаче кредита. При заработке 300 тыс. рублей за три месяца в расчет попадет 25 тыс. рублей в месяц.",
-      "url": "https://www.klerk.ru/buh/news/724421/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-18T15:29:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "74c840282306",
-      "title": "С 28 декабря 2026 года ФНС начнет применять новые индикаторы риска при проверках ККТ",
-      "summary": "Поводом для внимания станут высокая доля возвратов, чеков коррекции и расходных операций, отсутствие фискальных данных в течение 60 дней.",
-      "url": "https://www.klerk.ru/system/news/724553/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-18T15:21:12.000Z",
       "topic": "taxes"
     },
     {
@@ -382,16 +402,6 @@
       "topic": "taxes"
     },
     {
-      "id": "cb5e22a62c4a",
-      "title": "Трансляция XXI Межрегионального конкурса журналистского мастерства «Сибирь.ПРО-2026»",
-      "summary": "",
-      "url": "https://www.nsktv.ru/news/city/translyatsiya_xxi_mezhregionalnogo_konkursa_zhurnalistskogo_masterstva_sibir_pro_2026/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-14T07:50:00.000Z",
-      "topic": "city"
-    },
-    {
       "id": "9d18bcb507d3",
       "title": "Во Внуково откроется выставка авторских кукол «Рейс в тридевятое царство»",
       "summary": "",
@@ -430,16 +440,6 @@
       "source_url": "https://portal-kultura.ru/",
       "published_at": "2026-12-11T12:23:41.000Z",
       "topic": "industry"
-    },
-    {
-      "id": "f6ce05d7372f",
-      "title": "ВТБ подвел итоги седьмого сезона программы именных грантов",
-      "summary": "",
-      "url": "https://nsk.aif.ru/society/vtb-podvel-itogi-sedmogo-sezona-programmy-imennyh-grantov",
-      "source_name": "АиФ-Новосибирск",
-      "source_url": "https://nsk.aif.ru/",
-      "published_at": "2026-12-10T10:07:38.000Z",
-      "topic": "grants"
     },
     {
       "id": "ea2dff0e6304",
