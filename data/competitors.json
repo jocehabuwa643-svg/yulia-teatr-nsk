@@ -40,7 +40,7 @@
    "source_url": "https://2gis.ru/novosibirsk/firm/70000001111770325/tab/prices",
    "fetched_at": "2026-11-18",
    "confidence": "medium",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "skipped_policy"
   },
   {
@@ -151,7 +151,7 @@
    "source_url": "https://nsk.nik-show.ru/show/",
    "fetched_at": "2026-11-22",
    "confidence": "medium",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "ok",
    "observed": {
     "url": "https://nsk.nik-show.ru/show/",
@@ -159,7 +159,7 @@
     "content_hash": "a1efc9c8b3e91ae5",
     "text_length": 4824,
     "hash_at": "2026-12-07T12:02:38.086Z",
-    "last_ok_at": "2026-12-14T18:00:33.040Z",
+    "last_ok_at": "2026-12-21T09:33:14.507Z",
     "price": null,
     "changed_at": "2026-12-07T12:02:38.086Z"
    },
@@ -195,7 +195,7 @@
    "source_url": "https://nsk-warstation.ru/classvr",
    "fetched_at": "2026-11-21",
    "confidence": "medium",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "ok",
    "observed": {
     "url": "https://nsk-warstation.ru/classvr",
@@ -203,7 +203,7 @@
     "content_hash": "9d2f386c3f329011",
     "text_length": 2349,
     "hash_at": "2026-11-21T03:22:02.004Z",
-    "last_ok_at": "2026-12-14T18:00:33.040Z",
+    "last_ok_at": "2026-12-21T09:33:14.507Z",
     "price": null
    },
    "cases": [
@@ -278,7 +278,7 @@
    "source_url": "https://unc-planetary.ru/",
    "fetched_at": "2026-11-21",
    "confidence": "medium",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "unavailable",
    "observed": {
     "url": "https://unc-planetary.ru/",
@@ -332,17 +332,17 @@
    "source_url": "https://sovenok.edusite.ru/magicpage.html?page=971598",
    "fetched_at": "2026-11-18",
    "confidence": "medium",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "changed",
    "observed": {
     "url": "https://sovenok.edusite.ru/magicpage.html?page=971598",
     "http_status": 200,
-    "content_hash": "a8218f32c2a9f060",
-    "text_length": 36075,
-    "hash_at": "2026-12-14T18:00:33.040Z",
-    "last_ok_at": "2026-12-14T18:00:33.040Z",
+    "content_hash": "3a5eabc22800de6a",
+    "text_length": 36546,
+    "hash_at": "2026-12-21T09:33:14.507Z",
+    "last_ok_at": "2026-12-21T09:33:14.507Z",
     "price": null,
-    "changed_at": "2026-12-14T18:00:33.040Z"
+    "changed_at": "2026-12-21T09:33:14.507Z"
    },
    "cases": [
     {
@@ -376,7 +376,7 @@
    "source_url": "https://ds428nsk.edusite.ru/",
    "fetched_at": "2026-11-18",
    "confidence": "medium",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "ok",
    "observed": {
     "url": "https://ds428nsk.edusite.ru/",
@@ -384,7 +384,7 @@
     "content_hash": "1183cde986deee23",
     "text_length": 164332,
     "hash_at": "2026-11-30T12:13:15.502Z",
-    "last_ok_at": "2026-12-14T18:00:33.040Z",
+    "last_ok_at": "2026-12-21T09:33:14.507Z",
     "price": null,
     "changed_at": "2026-11-30T12:13:15.502Z"
    },
@@ -496,17 +496,17 @@
     }
    ],
    "verified_at": "2026-11-21",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "changed",
    "observed": {
     "url": "https://puppets-nsk.ru/",
     "http_status": 200,
-    "content_hash": "c0ca9b8fc9781812",
-    "text_length": 20286,
-    "hash_at": "2026-12-14T18:00:33.040Z",
-    "last_ok_at": "2026-12-14T18:00:33.040Z",
+    "content_hash": "e269a8cbc1a7fa1a",
+    "text_length": 15928,
+    "hash_at": "2026-12-21T09:33:14.507Z",
+    "last_ok_at": "2026-12-21T09:33:14.507Z",
     "price": null,
-    "changed_at": "2026-12-14T18:00:33.040Z"
+    "changed_at": "2026-12-21T09:33:14.507Z"
    }
   },
   {
@@ -587,17 +587,17 @@
     }
    ],
    "verified_at": "2026-11-21",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "changed",
    "observed": {
     "url": "https://www.nebo-nsk.ru/",
     "http_status": 200,
-    "content_hash": "f8f5551b46eadd2b",
-    "text_length": 5061,
-    "hash_at": "2026-12-14T18:00:33.040Z",
-    "last_ok_at": "2026-12-14T18:00:33.040Z",
+    "content_hash": "03fd48be206bbc8b",
+    "text_length": 5204,
+    "hash_at": "2026-12-21T09:33:14.507Z",
+    "last_ok_at": "2026-12-21T09:33:14.507Z",
     "price": null,
-    "changed_at": "2026-12-14T18:00:33.040Z"
+    "changed_at": "2026-12-21T09:33:14.507Z"
    }
   },
   {
@@ -646,7 +646,7 @@
    "source_url": "https://2gis.ru/novosibirsk/search/%D0%9E%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%82%D0%B0%D0%BD%D1%86%D0%B0%D0%BC",
    "fetched_at": "2026-11-18",
    "confidence": "low",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "skipped_policy"
   },
   {
@@ -932,7 +932,7 @@
    "source_url": "https://playpanda.ru/",
    "fetched_at": "2026-11-21",
    "confidence": "high",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "ok",
    "observed": {
     "url": "https://playpanda.ru/",
@@ -940,7 +940,7 @@
     "content_hash": "56a63343590de333",
     "text_length": 7021,
     "hash_at": "2026-11-21T03:22:02.004Z",
-    "last_ok_at": "2026-12-14T18:00:33.040Z",
+    "last_ok_at": "2026-12-21T09:33:14.507Z",
     "price": null,
     "price_note": "на странице несколько цен или диапазон — автоматически не определено"
    },
@@ -973,7 +973,7 @@
    "source_url": "https://2gis.ru/novosibirsk/firm/70000001066510068",
    "fetched_at": "2026-11-18",
    "confidence": "low",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "skipped_policy"
   },
   {
@@ -989,7 +989,7 @@
    "source_url": "https://zoon.ru/nsk/entertainment/mesto_semejnyh_torzhestv_i_detskij_loft_lisichka/price/",
    "fetched_at": "2026-11-18",
    "confidence": "low",
-   "checked_at": "2026-12-14T18:00:33.040Z",
+   "checked_at": "2026-12-21T09:33:14.507Z",
    "check_status": "skipped_policy"
   }
  ],

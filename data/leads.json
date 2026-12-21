@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "note": "Школы, детские сады и ДК/клубы по данным OpenStreetMap (ODbL); возможны пропуски. Потенциал на выезд = школы + детские сады (без коэффициентов). Обновляется раз в неделю: scripts/fetch-leads.mjs.",
-  "updated_at": "2026-12-14T17:49:31.186Z",
+  "updated_at": "2026-12-21T09:22:25.526Z",
   "stale": false,
   "sources": [
     {
@@ -10,10 +10,10 @@
       "url": "https://www.openstreetmap.org/copyright",
       "license": "ODbL 1.0 — © участники OpenStreetMap",
       "note": "Теги amenity=school / kindergarten / community_centre / arts_centre; неполно, возможны пропуски",
-      "fetched_at": "2026-12-14T17:49:31.186Z",
+      "fetched_at": "2026-12-21T09:22:25.526Z",
       "status": "partial",
-      "items": 800,
-      "osm_data_timestamp": "2026-12-14T17:57:06Z"
+      "items": 799,
+      "osm_data_timestamp": "2026-12-21T09:27:50Z"
     }
   ],
   "places": [
@@ -5786,7 +5786,7 @@
       "objects_truncated": false,
       "source": "osm-overpass",
       "fetched_at": "2026-12-14T17:49:31.186Z",
-      "stale": false,
+      "stale": true,
       "districts": [
         {
           "id": "r364776",
@@ -5908,7 +5908,9 @@
             82.9264
           ]
         }
-      ]
+      ],
+      "stale_since": "2026-12-21T09:22:25.526Z",
+      "stale_reason": "ответ не JSON (перегрузка сервера?)"
     },
     {
       "id": "berdsk",
@@ -6262,7 +6264,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-14T17:49:31.186Z",
+      "fetched_at": "2026-12-21T09:22:25.526Z",
       "stale": false
     },
     {
@@ -6271,21 +6273,13 @@
       "kind": "city",
       "school": 9,
       "kindergarten": 9,
-      "culture": 6,
+      "culture": 5,
       "potential": 18,
       "coords": [
-        54.61618,
-        83.30321
+        54.61797,
+        83.30198
       ],
       "objects": [
-        {
-          "n": "",
-          "k": "c",
-          "ll": [
-            54.57508,
-            83.33152
-          ]
-        },
         {
           "n": "",
           "k": "c",
@@ -6473,7 +6467,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-14T17:49:31.186Z",
+      "fetched_at": "2026-12-21T09:22:25.526Z",
       "stale": false
     },
     {
@@ -6516,7 +6510,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-14T17:49:31.186Z",
+      "fetched_at": "2026-12-21T09:22:25.526Z",
       "stale": false
     },
     {
@@ -6567,7 +6561,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-14T17:49:31.186Z",
+      "fetched_at": "2026-12-21T09:22:25.526Z",
       "stale": false
     },
     {
@@ -6650,16 +6644,14 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-07T11:53:32.294Z",
-      "stale": true,
-      "stale_since": "2026-12-14T17:49:31.186Z",
-      "stale_reason": "ответ не JSON (перегрузка сервера?)"
+      "fetched_at": "2026-12-21T09:22:25.526Z",
+      "stale": false
     }
   ],
   "totals": {
     "school": 329,
     "kindergarten": 423,
-    "culture": 48,
+    "culture": 47,
     "potential": 752,
     "places_total": 6,
     "places_ok": 5,
@@ -6667,7 +6659,7 @@
   },
   "partial": true,
   "stale_places": [
-    "ordynskoe"
+    "novosibirsk"
   ],
-  "stale_reason": "Ордынское: ответ не JSON (перегрузка сервера?)"
+  "stale_reason": "Новосибирск: ответ не JSON (перегрузка сервера?)"
 }
