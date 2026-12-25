@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T20:53:26.541Z",
+  "updated_at": "2026-12-25T10:30:21.207Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 1,
+  "sources_failed": 0,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
-      "status": "error",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
+      "status": "empty",
       "items": 0,
-      "error": "ФНС России (УФНС по Новосибирской области): HTTP 403",
-      "last_ok_at": "2026-12-11T07:49:40.370Z"
+      "total": 0,
+      "last_ok_at": "2026-12-25T10:30:21.207Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "ok",
       "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-24T20:53:26.541Z"
+      "last_ok_at": "2026-12-25T10:30:21.207Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "ok",
-      "items": 4,
-      "total": 29,
-      "last_ok_at": "2026-12-24T20:53:26.541Z"
+      "items": 6,
+      "total": 30,
+      "last_ok_at": "2026-12-25T10:30:21.207Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "ok",
-      "items": 8,
+      "items": 5,
       "total": 60,
-      "last_ok_at": "2026-12-24T20:53:26.541Z"
+      "last_ok_at": "2026-12-25T10:30:21.207Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "ok",
       "items": 1,
-      "total": 112,
-      "last_ok_at": "2026-12-24T20:53:26.541Z"
+      "total": 109,
+      "last_ok_at": "2026-12-25T10:30:21.207Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-24T20:53:26.541Z"
+      "last_ok_at": "2026-12-25T10:30:21.207Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
-      "status": "ok",
-      "items": 1,
+      "fetched_at": "2026-12-25T10:30:21.207Z",
+      "status": "empty",
+      "items": 0,
       "total": 30,
-      "last_ok_at": "2026-12-24T20:53:26.541Z"
+      "last_ok_at": "2026-12-25T10:30:21.207Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "ok",
-      "items": 12,
+      "items": 8,
       "total": 100,
-      "last_ok_at": "2026-12-24T20:53:26.541Z"
+      "last_ok_at": "2026-12-25T10:30:21.207Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-24T20:53:26.541Z",
+      "fetched_at": "2026-12-25T10:30:21.207Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,66 @@
     }
   ],
   "items": [
+    {
+      "id": "5e5f358fe289",
+      "title": "Театр «Глобус» устроил для юных новосибирцев благотворительные показы своих спектаклей",
+      "summary": "Сегодня в мире Снежной королевы может оказаться каждый. По сказке Андерсена её чертоги находятся далеко на севере — за вечными снегами. Но сегодня эти ледяные просторы «переехали» на большую сцену…",
+      "url": "https://www.nsktv.ru/news/obshchestvo/teatr_globus_ustroil_dlya_yunykh_novosibirtsev_blagotvoritelnye_pokazy_svoikh_spektakley/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-25T08:51:02.000Z",
+      "topic": "industry"
+    },
+    {
+      "id": "7b99fd194810",
+      "title": "Wildberries запустила корпоративные аккаунты для бизнеса и самозанятых",
+      "summary": "ИП, компании и самозанятые смогут один раз подтвердить реквизиты и использовать их в подключенных сервисах RWB. В аккаунт можно добавлять сотрудников с разными правами доступа.",
+      "url": "https://www.klerk.ru/buh/news/725782/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-25T08:20:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "89b6429a5b3d",
+      "title": "Приём заявок на конкурс «Краса осени» завершится 31 декабря",
+      "summary": "Кто станет «Красой осени»? Приём заявок завершится уже 31 декабря. Успевайте записать видеопрезентацию и отправить её в нашу редакцию. Десятки роликов уже поступили авторам проекта. Участники…",
+      "url": "https://www.nsktv.ru/news/medicine/priyem_zayavok_na_konkurs_krasa_oseni_zavershitsya_31_dekabrya/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-25T07:50:31.000Z",
+      "topic": "grants"
+    },
+    {
+      "id": "76f305e118e3",
+      "title": "Более 10 самозанятых с общим бывшим работодателем стали поводом для проверки ГИТ. Разбор приказа Минтруда № 498н",
+      "summary": "С 12 декабря 2026 года действует приказ Минтруда от 29.10.2026 № 498н: работа более чем с 10 самозанятыми с доходом свыше 25 тыс. Рублей, которые в прошлом квартале работали у одного работодателя…",
+      "url": "https://www.klerk.ru/user/2733999/725757/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-25T07:02:59.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "bbf149ca07d1",
+      "title": "Обзор новостей: бизнес обсудил с Путиным «легализацию» в делах о налогах, Минфин планирует упростить налоговые режимы для МСП, иностранцев обяжут подтверждать доход",
+      "summary": "Рассказываем о самых главных событиях, о которых писали и которые обсуждали в мире.",
+      "url": "https://www.klerk.ru/user/2198679/725586/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-25T05:22:45.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "63035be17741",
+      "title": "Туристические МСП привлекли 27 млрд рублей с господдержкой",
+      "summary": "Объем финансирования с начала 2026 года вырос на 14%. Поддержку получили почти 4,9 тыс. компаний, что более чем на 60% превышает показатель годом ранее.",
+      "url": "https://www.klerk.ru/buh/news/725537/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-25T05:15:00.000Z",
+      "topic": "taxes"
+    },
     {
       "id": "8188596a6945",
       "title": "Когда выгодно перейти с ОСНО на УСН «доходы минус расходы». Оптимизация налогообложения",
@@ -152,26 +212,6 @@
       "topic": "taxes"
     },
     {
-      "id": "1e8235250219",
-      "title": "Нарушителям правил применения ККТ начнут блокировать сайты",
-      "summary": "В реестр нарушителей включат организации и ИП, которые неоднократно не применяли кассы. Их интернет-ресурсы смогут блокировать с 1 июня 2027 года.",
-      "url": "https://www.klerk.ru/buh/news/725522/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-24T14:30:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "c596ae4e8d73",
-      "title": "Самозанятым увеличили взносы и выплаты по больничным. «Ночной бухгалтер» № 2334",
-      "summary": "В 2027 году страховая сумма по больничным для самозанятых будет 37 тыс. и 53 тыс. рублей.",
-      "url": "https://www.klerk.ru/buh/articles/725523/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-24T14:10:10.000Z",
-      "topic": "taxes"
-    },
-    {
       "id": "a5a7b0eb3c0b",
       "title": "Новогоднее чудо для трёх сибирских детей совершил полпред Серышев",
       "summary": "Полномочный представитель президента РФ Анатолий Серышев присоединился к всероссийской благотворительной акции «Ёлка желаний». Он поможет воплотить в жизнь заветные мечты детей из каждого региона СФО.",
@@ -180,26 +220,6 @@
       "source_url": "https://nsknews.info/",
       "published_at": "2026-12-24T14:10:00.000Z",
       "topic": "city"
-    },
-    {
-      "id": "560e9bd61434",
-      "title": "Минфин собирается упростить и унифицировать спецрежимы для малого бизнеса",
-      "summary": "Комплексную реформу налоговых режимов для микро- и малого бизнеса планируют провести в 2027 году. Отдельные режимы намерены сделать понятнее и объединить в единую систему.",
-      "url": "https://www.klerk.ru/buh/news/725652/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-24T13:18:30.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "1ddd2a03a494",
-      "title": "Переход на УСН с 2027 года при льготе по НДС: нужно ли подавать уведомление об освобождении",
-      "summary": "При переходе на УСН не нужно подавать новое уведомление в налоговую.",
-      "url": "https://www.klerk.ru/buh/news/725058/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-24T12:22:00.000Z",
-      "topic": "taxes"
     },
     {
       "id": "fdd63432adf1",
@@ -362,16 +382,6 @@
       "topic": "culture"
     },
     {
-      "id": "271a41524f3f",
-      "title": "Проект «Голоса Родной Земли» объединил песни и видео о культурных ценностях и любви к стране",
-      "summary": "О родной земле можно говорить по-разному. Но сегодня всё чаще на языке современной музыки. Проект «Голоса Родной Земли» объединил песни и видео о культурных ценностях и любви к стране без пафоса и…",
-      "url": "https://www.nsktv.ru/news/kultura_i_iskusstvo/proekt_golosa_rodnoy_zemli_obedinil_pesni_i_video_o_kulturnykh_tsennostyakh_i_lyubvi_k_strane/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-22T05:51:10.000Z",
-      "topic": "city"
-    },
-    {
       "id": "83b60fd9da3e",
       "title": "Число самозанятых в Новосибирской области выросло до 425 тысяч",
       "summary": "В УФНС говорят, что рост числа самозанятых означает, что всё больше людей работают легально.",
@@ -379,16 +389,6 @@
       "source_name": "АиФ-Новосибирск",
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-12-20T12:54:29.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "7993c952b851",
-      "title": "В Заельцовском районе Новосибирска провели новогодний праздник для особенных детей",
-      "summary": "На такие праздники в микрорайоне Стрижи приглашают целыми семьями, где воспитывают детей с ДЦП, ментальными нарушениями, другими отклонениями в развитии. Их объединяет местное дружное и очень…",
-      "url": "https://www.nsktv.ru/news/obshchestvo/v_zaeltsovskom_rayone_novosibirska_proveli_novogodniy_prazdnik_dlya_osobennykh_detey/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-20T05:02:00.000Z",
       "topic": "city"
     },
     {
