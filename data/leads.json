@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "note": "Школы, детские сады и ДК/клубы по данным OpenStreetMap (ODbL); возможны пропуски. Потенциал на выезд = школы + детские сады (без коэффициентов). Обновляется раз в неделю: scripts/fetch-leads.mjs.",
-  "updated_at": "2026-12-21T09:22:25.526Z",
+  "updated_at": "2026-12-28T10:05:54.991Z",
   "stale": false,
   "sources": [
     {
@@ -10,10 +10,10 @@
       "url": "https://www.openstreetmap.org/copyright",
       "license": "ODbL 1.0 — © участники OpenStreetMap",
       "note": "Теги amenity=school / kindergarten / community_centre / arts_centre; неполно, возможны пропуски",
-      "fetched_at": "2026-12-21T09:22:25.526Z",
-      "status": "partial",
-      "items": 799,
-      "osm_data_timestamp": "2026-12-21T09:27:50Z"
+      "fetched_at": "2026-12-28T10:05:54.991Z",
+      "status": "ok",
+      "items": 801,
+      "osm_data_timestamp": "2026-12-28T10:05:34Z"
     }
   ],
   "places": [
@@ -23,11 +23,11 @@
       "kind": "city",
       "school": 296,
       "kindergarten": 384,
-      "culture": 39,
+      "culture": 40,
       "potential": 680,
       "coords": [
-        55.00527,
-        82.95045
+        55.00532,
+        82.95048
       ],
       "objects": [
         {
@@ -84,6 +84,14 @@
           "ll": [
             55.06117,
             82.90449
+          ]
+        },
+        {
+          "n": "Дача",
+          "k": "c",
+          "ll": [
+            55.03518,
+            82.97381
           ]
         },
         {
@@ -660,14 +668,6 @@
           "ll": [
             55.03147,
             82.9052
-          ]
-        },
-        {
-          "n": "",
-          "k": "d",
-          "ll": [
-            55.03192,
-            82.92237
           ]
         },
         {
@@ -1410,8 +1410,8 @@
           "n": "Детский сад №133",
           "k": "d",
           "ll": [
-            54.98767,
-            82.82566
+            54.9875,
+            82.82568
           ]
         },
         {
@@ -1626,8 +1626,8 @@
           "n": "Детский сад №198 \"Речевичок\"",
           "k": "d",
           "ll": [
-            54.98843,
-            82.82553
+            54.98831,
+            82.82552
           ]
         },
         {
@@ -2835,7 +2835,7 @@
           "k": "d",
           "ll": [
             55.02922,
-            82.93137
+            82.93136
           ]
         },
         {
@@ -2987,7 +2987,7 @@
           "k": "d",
           "ll": [
             54.9633,
-            83.06439
+            83.06441
           ]
         },
         {
@@ -3010,8 +3010,8 @@
           "n": "Детский сад №60 \"Солнышко\"",
           "k": "d",
           "ll": [
-            54.96264,
-            83.06373
+            54.96265,
+            83.06376
           ]
         },
         {
@@ -3372,6 +3372,14 @@
           "ll": [
             55.01959,
             82.94992
+          ]
+        },
+        {
+          "n": "частный детский сад \"ЭЛИТ\"",
+          "k": "d",
+          "ll": [
+            55.03192,
+            82.92234
           ]
         },
         {
@@ -4146,8 +4154,8 @@
           "n": "Первомаец,СДЮСШОР,клуб спорт. единоборств",
           "k": "s",
           "ll": [
-            54.96619,
-            83.06023
+            54.96622,
+            83.06028
           ]
         },
         {
@@ -5362,8 +5370,8 @@
           "n": "Школа №48",
           "k": "s",
           "ll": [
-            54.98074,
-            82.82467
+            54.98067,
+            82.82468
           ]
         },
         {
@@ -5785,8 +5793,8 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-14T17:49:31.186Z",
-      "stale": true,
+      "fetched_at": "2026-12-28T10:05:54.991Z",
+      "stale": false,
       "districts": [
         {
           "id": "r364776",
@@ -5856,7 +5864,7 @@
           "culture": 2,
           "potential": 118,
           "coords": [
-            54.98683,
+            54.98682,
             82.85751
           ]
         },
@@ -5865,11 +5873,11 @@
           "name": "Октябрьский район",
           "school": 39,
           "kindergarten": 43,
-          "culture": 3,
+          "culture": 4,
           "potential": 82,
           "coords": [
-            55.0138,
-            82.9824
+            55.01405,
+            82.9823
           ]
         },
         {
@@ -5908,9 +5916,7 @@
             82.9264
           ]
         }
-      ],
-      "stale_since": "2026-12-21T09:22:25.526Z",
-      "stale_reason": "ответ не JSON (перегрузка сервера?)"
+      ]
     },
     {
       "id": "berdsk",
@@ -6264,7 +6270,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-21T09:22:25.526Z",
+      "fetched_at": "2026-12-28T10:05:54.991Z",
       "stale": false
     },
     {
@@ -6273,13 +6279,21 @@
       "kind": "city",
       "school": 9,
       "kindergarten": 9,
-      "culture": 5,
+      "culture": 6,
       "potential": 18,
       "coords": [
-        54.61797,
-        83.30198
+        54.61618,
+        83.30321
       ],
       "objects": [
+        {
+          "n": "",
+          "k": "c",
+          "ll": [
+            54.57508,
+            83.33152
+          ]
+        },
         {
           "n": "",
           "k": "c",
@@ -6467,7 +6481,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-21T09:22:25.526Z",
+      "fetched_at": "2026-12-28T10:05:54.991Z",
       "stale": false
     },
     {
@@ -6510,7 +6524,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-21T09:22:25.526Z",
+      "fetched_at": "2026-12-28T10:05:54.991Z",
       "stale": false
     },
     {
@@ -6561,7 +6575,7 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-21T09:22:25.526Z",
+      "fetched_at": "2026-12-28T10:05:54.991Z",
       "stale": false
     },
     {
@@ -6644,22 +6658,17 @@
       ],
       "objects_truncated": false,
       "source": "osm-overpass",
-      "fetched_at": "2026-12-21T09:22:25.526Z",
+      "fetched_at": "2026-12-28T10:05:54.991Z",
       "stale": false
     }
   ],
   "totals": {
     "school": 329,
     "kindergarten": 423,
-    "culture": 47,
+    "culture": 49,
     "potential": 752,
     "places_total": 6,
-    "places_ok": 5,
-    "places_stale": 1
-  },
-  "partial": true,
-  "stale_places": [
-    "novosibirsk"
-  ],
-  "stale_reason": "Новосибирск: ответ не JSON (перегрузка сервера?)"
+    "places_ok": 6,
+    "places_stale": 0
+  }
 }
