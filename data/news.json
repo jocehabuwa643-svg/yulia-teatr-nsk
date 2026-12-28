@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:07:53.535Z",
+  "updated_at": "2026-12-28T11:29:02.891Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 0,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "empty",
       "items": 0,
-      "total": 0,
-      "last_ok_at": "2026-12-27T20:07:53.535Z"
+      "total": 2,
+      "last_ok_at": "2026-12-28T11:29:02.891Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "ok",
       "items": 12,
       "total": 50,
-      "last_ok_at": "2026-12-27T20:07:53.535Z"
+      "last_ok_at": "2026-12-28T11:29:02.891Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "ok",
       "items": 2,
       "total": 30,
-      "last_ok_at": "2026-12-27T20:07:53.535Z"
+      "last_ok_at": "2026-12-28T11:29:02.891Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "ok",
       "items": 3,
       "total": 60,
-      "last_ok_at": "2026-12-27T20:07:53.535Z"
+      "last_ok_at": "2026-12-28T11:29:02.891Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "empty",
       "items": 0,
       "total": 100,
-      "last_ok_at": "2026-12-27T20:07:53.535Z"
+      "last_ok_at": "2026-12-28T11:29:02.891Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-27T20:07:53.535Z"
+      "last_ok_at": "2026-12-28T11:29:02.891Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "empty",
       "items": 0,
       "total": 30,
-      "last_ok_at": "2026-12-27T20:07:53.535Z"
+      "last_ok_at": "2026-12-28T11:29:02.891Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "ok",
-      "items": 11,
+      "items": 10,
       "total": 100,
-      "last_ok_at": "2026-12-27T20:07:53.535Z"
+      "last_ok_at": "2026-12-28T11:29:02.891Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-27T20:07:53.535Z",
+      "fetched_at": "2026-12-28T11:29:02.891Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -132,64 +132,104 @@
   ],
   "items": [
     {
-      "id": "a246238860a2",
-      "title": "Новый порядок уплаты взносов «на травматизм» на АУСН в 2027",
-      "summary": "С 1 января 2027 года организации и ИП на автоматизированной упрощенной системе налогообложения (АУСН) начнут перечислять страховые взносы на травматизм по новым правилам. Изменения затронут не…",
-      "url": "https://www.klerk.ru/user/2723591/725991/",
+      "id": "d0a61affe32d",
+      "title": "Проверка контрагента. Дед Мороз на НПД получил аванс и прислал чек на весь гонорар",
+      "summary": "ИП оплатил выступление Деда Мороза в два приема. Разбираю, на какие даты проверить статус самозанятого и как найти лишнюю сумму, если в последнем чеке исполнитель указал весь гонорар.",
+      "url": "https://www.klerk.ru/user/2725223/726212/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-27T07:15:00.000Z",
+      "published_at": "2026-12-28T10:08:45.000Z",
       "topic": "taxes"
     },
     {
-      "id": "bb27df91f58d",
-      "title": "Закрыли ИП, а стаж не появился в выписке СФР: что проверить после уплаты взносов",
-      "summary": "Сверяем дату закрытия ИП, взносы и сведения на пенсионном счете. Пример расчета за полгода и готовый запрос в СФР.",
-      "url": "https://www.klerk.ru/user/2558213/725981/",
+      "id": "1a95819dbee2",
+      "title": "Можно ли вернуть аванс заказчику, чтобы не слететь с НПД при превышении лимита — разъяснила эксперт",
+      "summary": "В каких случаях деньги можно вернуть заказчику и переоформить на ИП.",
+      "url": "https://www.klerk.ru/buh/news/726065/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-27T04:00:00.000Z",
+      "published_at": "2026-12-28T10:00:00.000Z",
       "topic": "taxes"
     },
     {
-      "id": "f7dba333dfc8",
-      "title": "Чек 31 декабря, деньги в январе. Когда учесть доход от эквайринга на УСН и АУСН?",
-      "summary": "Покупатель забрал заказ 31 декабря и расплатился картой. Магазин выдал чек, но деньги от банка пришли только в январе. На обычной УСН это январский доход. Если магазин уже работал на АУСН, продажа…",
-      "url": "https://www.klerk.ru/user/2710629/726002/",
+      "id": "7d84e2ad1787",
+      "title": "Какие проблемы с онлайн-кассами чаще всего обнаруживаются в конце года",
+      "summary": "В конце года нагрузка на торговые точки традиционно возрастает. Покупателей становится больше, кассы работают практически без перерывов, сотрудники торопятся обслужить очереди, а у предпринимателей…",
+      "url": "https://www.klerk.ru/blogs/ooo-oblako-365/726195/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-27T02:42:55.000Z",
+      "published_at": "2026-12-28T09:21:52.000Z",
       "topic": "taxes"
     },
     {
-      "id": "c34b90875611",
-      "title": "Выручка пробила 20 млн ₽? Как в 2027 году законно избежать НДС и сэкономить до 420 000 ₽ при переходе на АУСН",
-      "summary": "Доход от 20 до 60 млн ₽? Узнайте, как законно не платить НДС в 2027 году. Разбор 3 сценариев перехода на АУСН, скрытые риски, восстановление НДС и пошаговый чек-лист для бухгалтера. Считаем реальную…",
-      "url": "https://www.klerk.ru/user/1963286/725983/",
+      "id": "c1dcc2fec1bd",
+      "title": "Самозанятый аннулировал чек, а деньги не вернул. Что делать бухгалтеру",
+      "summary": "Магазин заплатил редактору 84 000 ₽. Через месяц бухгалтер проверила чек по QR-коду и увидела отметку об аннулировании. Можно ли оставить расход и что проверить по НДФЛ и взносам?",
+      "url": "https://www.klerk.ru/user/2707915/726187/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-26T15:34:58.000Z",
+      "published_at": "2026-12-28T08:54:17.000Z",
       "topic": "taxes"
     },
     {
-      "id": "a86058df2db0",
-      "title": "Сколько ИП с двумя сотрудниками заплатит за бухгалтерию в 2027 году",
-      "summary": "В двух расчетах для «Клерка» бухгалтерское обслуживание ИП обошлось в 9 тыс. и 11,7 тыс. рублей в месяц. Сохранится ли эта цена в январе, зависит от условий договора и срока подписки.",
-      "url": "https://www.klerk.ru/buh/news/724995/",
+      "id": "b526c175ef44",
+      "title": "Самозанятых в Новосибирской области стало вдвое больше в 2026 году",
+      "summary": "В целом по Сибири число предпринимателей с таким статусом выросло на 23% — до 1,9 млн физлиц и ИП. Такие данные приводит Россельхозбанк.",
+      "url": "https://nsknews.info/news/samozaniatyx-v-novosibirskoi-oblasti-stalo-vdvoe-bolse-v-2026-godu",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-28T08:25:00.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "102b452410d5",
+      "title": "ФНС: авансы при переходе с АУСН на УСН повторно учитывать не нужно",
+      "summary": "Если предоплата вошла в налоговую базу по АУСН, после смены режима ее не включают в доходы по УСН. Это правило действует и при отгрузке товаров или оказании услуг после перехода.",
+      "url": "https://www.klerk.ru/buh/news/725829/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-26T14:00:00.000Z",
+      "published_at": "2026-12-28T08:14:00.000Z",
       "topic": "taxes"
     },
     {
-      "id": "b59eebed5d67",
-      "title": "Курсы по новым ФСБУ, УСН и аналитике 1С со скидками до 82%: по просьбам читателей акцию продлили до 30 декабря",
-      "summary": "Центр обучения «Клерка» продлил действие новогодних скидок по многочисленным обращениям бухгалтеров и руководителей, которые не успели согласовать оплату до 25 декабря. До 30 декабря 2026 года…",
-      "url": "https://www.klerk.ru/buh/news/725896/",
+      "id": "c7012920181c",
+      "title": "Новосибирские предприниматели провели утренник для детей в больнице",
+      "summary": "Предприниматели в преддверии праздника провели утренник для юных новосибирцев, которые будут встречать Новый год в больничных палатах. Вместо скучных больничных будней — настоящее новогоднее чудо. В…",
+      "url": "https://www.nsktv.ru/news/obshchestvo/novosibirskie_predprinimateli_proveli_utrennik_dlya_detey_v_bolnitse/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-28T07:29:58.000Z",
+      "topic": "industry"
+    },
+    {
+      "id": "235d82ab3007",
+      "title": "Переход с АУСН на УСН с 2027 года: сроки, ловушки и расчет налоговой нагрузки",
+      "summary": "С 2026 года порог освобождения от НДС на УСН снизился до 20 млн рублей, а на АУСН сохраняется лимит 60 млн рублей без НДС. Режим задумывали как способ избавиться от отчетности, но он стал еще и…",
+      "url": "https://www.klerk.ru/blogs/astral/725855/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-26T10:27:00.000Z",
+      "published_at": "2026-12-28T07:17:49.000Z",
       "topic": "taxes"
+    },
+    {
+      "id": "d2e996381798",
+      "title": "Театры и спортивные клубы Новосибирска пережили кадровые рокировки",
+      "summary": "В 2026 году учреждения культуры меняли руководителей, а профессиональные команды — тренерские штабы Сообщение Театры и спортивные клубы Новосибирска пережили кадровые рокировки появились сначала на…",
+      "url": "https://infopro54.ru/news/teatry-i-sportivnye-kluby-novosibirska-perezhili-kadrovye-rokirovki/",
+      "source_name": "Infopro54",
+      "source_url": "https://infopro54.ru/category/news/society/culture/",
+      "published_at": "2026-12-28T05:00:15.000Z",
+      "topic": "culture"
+    },
+    {
+      "id": "52e12d0551f1",
+      "title": "Сложно ли играть Деда Мороза и Снегурочку — рассказали артисты театров",
+      "summary": "Нарядная ёлка, стол с угощениями, яркий свет гирлянды: ещё немного — и в каждом доме зазвучат долгожданные куранты. В эти зимние дни малыши с нетерпением ждут встречи с Дедом Морозом и Снегурочкой…",
+      "url": "https://nsknews.info/news/glavnye-zimnie-volsebniki-kak-novosibirskie-artisty-stanoviatsia-dedom-morozom-i-snegurockoi",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-28T00:30:57.000Z",
+      "topic": "industry"
     },
     {
       "id": "25ae5417484d",
@@ -282,26 +322,6 @@
       "topic": "city"
     },
     {
-      "id": "7fb1fd267470",
-      "title": "Дед Мороз спецназа «Ермак» прилетел к детям на вертолёте",
-      "summary": "Дед Мороз специального назначения прилетел к детям на вертолёте. «Этот наряд известного сказочного персонажа висит не в обычной костюмерной, а в кабинете отряда \"Ермак\". На встречу с детьми, надев…",
-      "url": "https://www.nsktv.ru/news/obshchestvo/ded_moroz_spetsnaza_ermak_priletel_k_detyam_na_vertolyete/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-24T05:57:51.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "ffc666e3ee17",
-      "title": "КХЛ запустила школьные квизы с раздачей шайб в чат-боте MAX",
-      "summary": "Юные новосибирцы и их родители могут принять участие в онлайн-викторине, приуроченной ко Дню хоккея. Проект организовала образовательная платформа «Сферум» совместно с КХЛ, сообщает пресс-служба…",
-      "url": "https://nsknews.info/news/kxl-zapustila-skolnye-kvizy-s-razdacei-saib-v-cat-bote-max",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-24T05:21:29.000Z",
-      "topic": "city"
-    },
-    {
       "id": "5c7eebb5e598",
       "title": "Банки расширяют финансирование МСП в сфере строительства ИЖС",
       "summary": "",
@@ -309,16 +329,6 @@
       "source_name": "АиФ-Новосибирск",
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-12-24T04:49:42.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "a49d71bfbbe5",
-      "title": "Новое общежитие физматшколы НГУ ввели в эксплуатацию",
-      "summary": "Специализированный учебно-научный центр Новосибирского государственного университета (СУНЦ НГУ) получил новое общежитие. Постройка площадью около 15 000 кв. метров стала частью современного кампуса…",
-      "url": "https://nsknews.info/news/novoe-obshhezitie-fizmatskoly-ngu-vveli-v-ekspluataciiu",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-24T03:45:50.000Z",
       "topic": "city"
     },
     {
@@ -519,16 +529,6 @@
       "source_name": "Infopro54",
       "source_url": "https://infopro54.ru/category/news/society/culture/",
       "published_at": "2026-12-06T12:00:57.000Z",
-      "topic": "culture"
-    },
-    {
-      "id": "e48a0df212ce",
-      "title": "Ловушка похвалы: психолог Рюмина рассказала новосибирцам, чем опасна культура сравнения детей",
-      "summary": "Чаще всего сегодня родители хвалят ребенка за результат, обесценивая процесс его достижения Сообщение Ловушка похвалы: психолог Рюмина рассказала новосибирцам, чем опасна культура сравнения детей…",
-      "url": "https://infopro54.ru/news/lovushka-pohvaly-psiholog-ryumina-rasskazala-novosibirczam-chem-opasna-kultura-sravneniya-detej/",
-      "source_name": "Infopro54",
-      "source_url": "https://infopro54.ru/category/news/society/culture/",
-      "published_at": "2026-12-04T09:00:35.000Z",
       "topic": "culture"
     }
   ]
