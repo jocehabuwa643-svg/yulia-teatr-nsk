@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:29:02.891Z",
+  "updated_at": "2026-12-29T00:18:41.261Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 0,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "empty",
       "items": 0,
       "total": 2,
-      "last_ok_at": "2026-12-28T11:29:02.891Z"
+      "last_ok_at": "2026-12-29T00:18:41.261Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "ok",
-      "items": 12,
+      "items": 13,
       "total": 50,
-      "last_ok_at": "2026-12-28T11:29:02.891Z"
+      "last_ok_at": "2026-12-29T00:18:41.261Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "ok",
       "items": 2,
       "total": 30,
-      "last_ok_at": "2026-12-28T11:29:02.891Z"
+      "last_ok_at": "2026-12-29T00:18:41.261Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "ok",
-      "items": 3,
+      "items": 5,
       "total": 60,
-      "last_ok_at": "2026-12-28T11:29:02.891Z"
+      "last_ok_at": "2026-12-29T00:18:41.261Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "empty",
       "items": 0,
-      "total": 100,
-      "last_ok_at": "2026-12-28T11:29:02.891Z"
+      "total": 101,
+      "last_ok_at": "2026-12-29T00:18:41.261Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-28T11:29:02.891Z"
+      "last_ok_at": "2026-12-29T00:18:41.261Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "empty",
       "items": 0,
       "total": 30,
-      "last_ok_at": "2026-12-28T11:29:02.891Z"
+      "last_ok_at": "2026-12-29T00:18:41.261Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "ok",
-      "items": 10,
+      "items": 7,
       "total": 100,
-      "last_ok_at": "2026-12-28T11:29:02.891Z"
+      "last_ok_at": "2026-12-29T00:18:41.261Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-28T11:29:02.891Z",
+      "fetched_at": "2026-12-29T00:18:41.261Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -131,6 +131,66 @@
     }
   ],
   "items": [
+    {
+      "id": "138ee7ff4325",
+      "title": "Налоговая определилась с формой возврата технологического сбора для ИП и компаний",
+      "summary": "Организации и ИП смогут использовать рекомендуемые форму и электронный формат заявления. Новый сбор вводится с 27 декабря 2026 года.",
+      "url": "https://www.klerk.ru/buh/news/726117/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-28T15:12:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "18c061b572b8",
+      "title": "Ёлочные игрушки из глины смастерили дети в новосибирском центре «Угол»",
+      "summary": "Новогоднюю мастерскую открыли в эти дни в подростковом центре «Угол». Здесь предлагают подготовиться к празднику в уютной компании. Школьников научили создавать ёлочные игрушки из глины.",
+      "url": "https://nsknews.info/news/elocnye-igruski-iz-gliny-smasterili-deti-v-novosibirskom-centre-ugol",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-28T13:10:50.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "a14652fb0cd3",
+      "title": "КУБ дня. Про страховые взносы на АУСН",
+      "summary": "Рассказываем, нужно ли ИП на АУСН платить страховые взносы за себя.",
+      "url": "https://www.klerk.ru/buh/articles/726275/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-28T12:37:44.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "4f8f436a3240",
+      "title": "ИП и частнопрактикующие специалисты должны заплатить 57 390 рублей взносов",
+      "summary": "Годовые страховые взносы за 2026 год нужно перечислить не позднее 28 декабря. Обязанность сохраняется даже при нулевом доходе.",
+      "url": "https://www.klerk.ru/buh/news/726145/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-28T12:36:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "43ef280e665b",
+      "title": "Часть концессионных школ в Новосибирске откроют в I квартале 2027 года",
+      "summary": "Об этом сообщила пресс-служба губернатора Андрея Травникова. Сегодня он вместе с полпредом президента РФ в СФО Анатолием Серышевым проконтролировал ситуацию на четырёх из шести объектов: на улицах…",
+      "url": "https://nsknews.info/news/cast-koncessionnyx-skol-v-novosibirske-otkroiut-v-i-kvartale-2027-goda",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-28T12:15:00.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "bc37a2e385cc",
+      "title": "Театральный год в Новосибирске был большой, плотный и без пауз",
+      "summary": "Театральная жизнь была так плотно насыщенна событиями, что году потребовалась «бесшовная конструкция» — практически без летнего тайм-аута Сообщение Театральный год в Новосибирске был большой…",
+      "url": "https://infopro54.ru/news/teatralnyj-god-v-novosibirske-byl-bolshoj-plotnyj-i-bez-pauz/",
+      "source_name": "Infopro54",
+      "source_url": "https://infopro54.ru/category/news/society/culture/",
+      "published_at": "2026-12-28T12:00:03.000Z",
+      "topic": "culture"
+    },
     {
       "id": "d0a61affe32d",
       "title": "Проверка контрагента. Дед Мороз на НПД получил аванс и прислал чек на весь гонорар",
@@ -162,16 +222,6 @@
       "topic": "taxes"
     },
     {
-      "id": "c1dcc2fec1bd",
-      "title": "Самозанятый аннулировал чек, а деньги не вернул. Что делать бухгалтеру",
-      "summary": "Магазин заплатил редактору 84 000 ₽. Через месяц бухгалтер проверила чек по QR-коду и увидела отметку об аннулировании. Можно ли оставить расход и что проверить по НДФЛ и взносам?",
-      "url": "https://www.klerk.ru/user/2707915/726187/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T08:54:17.000Z",
-      "topic": "taxes"
-    },
-    {
       "id": "b526c175ef44",
       "title": "Самозанятых в Новосибирской области стало вдвое больше в 2026 году",
       "summary": "В целом по Сибири число предпринимателей с таким статусом выросло на 23% — до 1,9 млн физлиц и ИП. Такие данные приводит Россельхозбанк.",
@@ -182,16 +232,6 @@
       "topic": "city"
     },
     {
-      "id": "102b452410d5",
-      "title": "ФНС: авансы при переходе с АУСН на УСН повторно учитывать не нужно",
-      "summary": "Если предоплата вошла в налоговую базу по АУСН, после смены режима ее не включают в доходы по УСН. Это правило действует и при отгрузке товаров или оказании услуг после перехода.",
-      "url": "https://www.klerk.ru/buh/news/725829/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T08:14:00.000Z",
-      "topic": "taxes"
-    },
-    {
       "id": "c7012920181c",
       "title": "Новосибирские предприниматели провели утренник для детей в больнице",
       "summary": "Предприниматели в преддверии праздника провели утренник для юных новосибирцев, которые будут встречать Новый год в больничных палатах. Вместо скучных больничных будней — настоящее новогоднее чудо. В…",
@@ -200,16 +240,6 @@
       "source_url": "https://www.nsktv.ru/",
       "published_at": "2026-12-28T07:29:58.000Z",
       "topic": "industry"
-    },
-    {
-      "id": "235d82ab3007",
-      "title": "Переход с АУСН на УСН с 2027 года: сроки, ловушки и расчет налоговой нагрузки",
-      "summary": "С 2026 года порог освобождения от НДС на УСН снизился до 20 млн рублей, а на АУСН сохраняется лимит 60 млн рублей без НДС. Режим задумывали как способ избавиться от отчетности, но он стал еще и…",
-      "url": "https://www.klerk.ru/blogs/astral/725855/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T07:17:49.000Z",
-      "topic": "taxes"
     },
     {
       "id": "d2e996381798",
@@ -272,16 +302,6 @@
       "topic": "city"
     },
     {
-      "id": "fdd63432adf1",
-      "title": "Выпускникам «Школы принимающих родителей» выдали свидетельства",
-      "summary": "В новосибирском центре помощи детям «Жемчужина» подвели итоги работы «Школ принимающих родителей» за 2026 год. Выпускникам вручили свидетельства об окончании обучения — документ, без которого…",
-      "url": "https://nsknews.info/news/novosibircam-vrucili-svidetelstva-ob-okoncanii-skoly-prinimaiushhix-roditelei",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-24T11:10:50.000Z",
-      "topic": "city"
-    },
-    {
       "id": "e5826aa648cf",
       "title": "Ровно неделя остается, чтобы подать заявку на конкурс «Краса осени»",
       "summary": "Одна из претенденток на титул — жительница Новосибирска Вера. Уверена: молодость — это не цифры в паспорте. Решилась на перемены и поступила в медицинский колледж. Учится в окружении вчерашних…",
@@ -289,16 +309,6 @@
       "source_name": "Вести Новосибирск",
       "source_url": "https://www.nsktv.ru/",
       "published_at": "2026-12-24T08:21:39.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "8482d39e7ee4",
-      "title": "Созданную в Новосибирске игру для онкобольных детей распространят по РФ",
-      "summary": "Интерактивный альбом с наклейками, разработанный новосибирцами специально для пациентов детских онкологических отделений, бесплатно растиражируют в больницах по всей стране.",
-      "url": "https://nsknews.info/news/sozdannuiu-v-novosibirske-igru-dlia-onkobolnyx-detei-rasprostraniat-po-rf",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-24T08:05:50.000Z",
       "topic": "city"
     },
     {
@@ -520,16 +530,6 @@
       "source_url": "https://www.nalog.gov.ru/rn54/",
       "published_at": "2026-12-07T09:30:22.000Z",
       "topic": "taxes"
-    },
-    {
-      "id": "9f3ea14c17a9",
-      "title": "Элементарно, Вольфганг! Новосибирский оперный театр показал оперу Моцарта а ля Конан Дойл и Агата Кристи",
-      "summary": "НОВАТ переместил редкую оперу Моцарта в эстетику английского усадебного детектива — далеко от эпохи и локации исходного либретто, но очень увлекательно Сообщение Элементарно, Вольфганг!…",
-      "url": "https://infopro54.ru/news/elementarno-volfgang-novosibirskij-opernyj-teatr-pokazal-operu-moczarta-a-lya-konan-dojl-i-agata-kristi/",
-      "source_name": "Infopro54",
-      "source_url": "https://infopro54.ru/category/news/society/culture/",
-      "published_at": "2026-12-06T12:00:57.000Z",
-      "topic": "culture"
     }
   ]
 }
