@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T00:18:41.261Z",
+  "updated_at": "2026-12-29T10:57:48.837Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 0,
+  "sources_failed": 1,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "empty",
       "items": 0,
       "total": 2,
-      "last_ok_at": "2026-12-29T00:18:41.261Z"
+      "last_ok_at": "2026-12-29T10:57:48.837Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "ok",
       "items": 13,
       "total": 50,
-      "last_ok_at": "2026-12-29T00:18:41.261Z"
+      "last_ok_at": "2026-12-29T10:57:48.837Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "ok",
-      "items": 2,
+      "items": 1,
       "total": 30,
-      "last_ok_at": "2026-12-29T00:18:41.261Z"
+      "last_ok_at": "2026-12-29T10:57:48.837Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
-      "status": "ok",
-      "items": 5,
-      "total": 60,
+      "fetched_at": "2026-12-29T10:57:48.837Z",
+      "status": "error",
+      "items": 0,
+      "error": "robots.txt недоступен: https://nsknews.info/robots.txt: таймаут 10000 мс",
       "last_ok_at": "2026-12-29T00:18:41.261Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "empty",
       "items": 0,
-      "total": 101,
-      "last_ok_at": "2026-12-29T00:18:41.261Z"
+      "total": 102,
+      "last_ok_at": "2026-12-29T10:57:48.837Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-29T00:18:41.261Z"
+      "last_ok_at": "2026-12-29T10:57:48.837Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
-      "status": "empty",
-      "items": 0,
+      "fetched_at": "2026-12-29T10:57:48.837Z",
+      "status": "ok",
+      "items": 1,
       "total": 30,
-      "last_ok_at": "2026-12-29T00:18:41.261Z"
+      "last_ok_at": "2026-12-29T10:57:48.837Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "ok",
-      "items": 7,
+      "items": 12,
       "total": 100,
-      "last_ok_at": "2026-12-29T00:18:41.261Z"
+      "last_ok_at": "2026-12-29T10:57:48.837Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-29T00:18:41.261Z",
+      "fetched_at": "2026-12-29T10:57:48.837Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -132,13 +132,73 @@
   ],
   "items": [
     {
-      "id": "138ee7ff4325",
-      "title": "Налоговая определилась с формой возврата технологического сбора для ИП и компаний",
-      "summary": "Организации и ИП смогут использовать рекомендуемые форму и электронный формат заявления. Новый сбор вводится с 27 декабря 2026 года.",
-      "url": "https://www.klerk.ru/buh/news/726117/",
+      "id": "e306593eedb4",
+      "title": "Наняли иностранца по патенту без статуса ИП — придется платить 30% взносов",
+      "summary": "Физлицо без статуса ИП становится страхователем при заключении договора ГПХ с иностранным специалистом. В 2026 году взносы начисляются по тарифу 30%, а после превышения предельной базы — 15,1%.",
+      "url": "https://www.klerk.ru/buh/news/726451/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T15:12:00.000Z",
+      "published_at": "2026-12-29T10:30:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "6e3df8588d2f",
+      "title": "Большой Московский цирк покажет в Петербурге «Сказку о Белоснежке и семи гномах»",
+      "summary": "",
+      "url": "https://portal-kultura.ru/articles/news/380424-bolshoy-moskovskiy-tsirk-pokazhet-v-peterburge-skazku-o-belosnezhke-i-semi-gnomakh/",
+      "source_name": "Газета «Культура»",
+      "source_url": "https://portal-kultura.ru/",
+      "published_at": "2026-12-29T09:25:14.000Z",
+      "topic": "culture"
+    },
+    {
+      "id": "203c7b856413",
+      "title": "НДС на УСН в 2027 году: часто задаваемые вопросы и ответы эксперта",
+      "summary": "Рост порога доходов для пониженных ставок, необходимость и порядок восстановления, льготы для общепита — Вера Сокуренко разбирает эти и другие вопросы, которые больше всего волнуют упрощенцев.",
+      "url": "https://www.klerk.ru/buh/news/726504/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-29T09:04:26.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "5c3e5a0a9faa",
+      "title": "Штрафы за онлайн-кассы вырастут в 15 раз, а ИП приравняют к ООО",
+      "summary": "Государственная Дума приняла в третьем чтении законопроект № 1096244-8, который существенно меняет ответственность за нарушения при работе с онлайн-кассами.",
+      "url": "https://www.klerk.ru/user/1992102/726216/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-29T09:00:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "870be0416186",
+      "title": "ИП перечислил за компанию 770 тысяч рублей. Почему ФНС погасила его собственные долги?",
+      "summary": "В назначении платежа стоял верный ИНН. В поле 60 — другой. Разберем дело № А19-20223/2024 и проверим, как перечислить ЕНП за третье лицо, зачесть остаток или вернуть деньги.",
+      "url": "https://www.klerk.ru/user/2707915/726479/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-29T08:34:16.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "475c79a93be9",
+      "title": "Правило 60 часов для самозанятых: разбираем нюансы, которых нет в постановлении № 760",
+      "summary": "С 1 октября 2026 года действуют ограничения на работу самозанятых через цифровые платформы. Но постановление № 760 не отвечает на ряд практических вопросов: как учитывать время выполнения, сколько…",
+      "url": "https://www.klerk.ru/blogs/astral/726252/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-29T08:29:38.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "7011b4ec74e1",
+      "title": "Договор на маркетинговые услуги с самозанятым в 2027: что проверить, чтобы расход приняли",
+      "summary": "Допустим, маркетолог на НПД получает от вас 80 000 ₽ в месяц за работу и 150 000 ₽ на рекламу, одной суммой. Для налоговой это целиком его доход: в ноябре 2027 года лимит кончится, НДФЛ и взносы…",
+      "url": "https://www.klerk.ru/user/2736184/726197/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-29T07:15:20.000Z",
       "topic": "taxes"
     },
     {
@@ -150,26 +210,6 @@
       "source_url": "https://nsknews.info/",
       "published_at": "2026-12-28T13:10:50.000Z",
       "topic": "city"
-    },
-    {
-      "id": "a14652fb0cd3",
-      "title": "КУБ дня. Про страховые взносы на АУСН",
-      "summary": "Рассказываем, нужно ли ИП на АУСН платить страховые взносы за себя.",
-      "url": "https://www.klerk.ru/buh/articles/726275/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T12:37:44.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "4f8f436a3240",
-      "title": "ИП и частнопрактикующие специалисты должны заплатить 57 390 рублей взносов",
-      "summary": "Годовые страховые взносы за 2026 год нужно перечислить не позднее 28 декабря. Обязанность сохраняется даже при нулевом доходе.",
-      "url": "https://www.klerk.ru/buh/news/726145/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T12:36:00.000Z",
-      "topic": "taxes"
     },
     {
       "id": "43ef280e665b",
@@ -190,36 +230,6 @@
       "source_url": "https://infopro54.ru/category/news/society/culture/",
       "published_at": "2026-12-28T12:00:03.000Z",
       "topic": "culture"
-    },
-    {
-      "id": "d0a61affe32d",
-      "title": "Проверка контрагента. Дед Мороз на НПД получил аванс и прислал чек на весь гонорар",
-      "summary": "ИП оплатил выступление Деда Мороза в два приема. Разбираю, на какие даты проверить статус самозанятого и как найти лишнюю сумму, если в последнем чеке исполнитель указал весь гонорар.",
-      "url": "https://www.klerk.ru/user/2725223/726212/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T10:08:45.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "1a95819dbee2",
-      "title": "Можно ли вернуть аванс заказчику, чтобы не слететь с НПД при превышении лимита — разъяснила эксперт",
-      "summary": "В каких случаях деньги можно вернуть заказчику и переоформить на ИП.",
-      "url": "https://www.klerk.ru/buh/news/726065/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T10:00:00.000Z",
-      "topic": "taxes"
-    },
-    {
-      "id": "7d84e2ad1787",
-      "title": "Какие проблемы с онлайн-кассами чаще всего обнаруживаются в конце года",
-      "summary": "В конце года нагрузка на торговые точки традиционно возрастает. Покупателей становится больше, кассы работают практически без перерывов, сотрудники торопятся обслужить очереди, а у предпринимателей…",
-      "url": "https://www.klerk.ru/blogs/ooo-oblako-365/726195/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-28T09:21:52.000Z",
-      "topic": "taxes"
     },
     {
       "id": "b526c175ef44",
@@ -460,16 +470,6 @@
       "source_url": "https://nsk.aif.ru/",
       "published_at": "2026-12-16T03:30:30.000Z",
       "topic": "city"
-    },
-    {
-      "id": "d5ca7e1b968c",
-      "title": "В Петербурге пройдет гала-концерт лауреатов Детского конкурса имени Андрея Петрова",
-      "summary": "",
-      "url": "https://portal-kultura.ru/articles/news/380198-v-peterburge-proydyet-gala-kontsert-laureatov-detskogo-konkursa-imeni-andreya-petrova/",
-      "source_name": "Газета «Культура»",
-      "source_url": "https://portal-kultura.ru/",
-      "published_at": "2026-12-15T06:54:55.000Z",
-      "topic": "culture"
     },
     {
       "id": "d6a654abbc2f",
