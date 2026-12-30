@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:56:31.712Z",
+  "updated_at": "2026-12-30T10:44:47.895Z",
   "stale": false,
   "sources_total": 8,
   "sources_failed": 0,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "ok",
       "items": 1,
       "total": 2,
-      "last_ok_at": "2026-12-29T21:56:31.712Z"
+      "last_ok_at": "2026-12-30T10:44:47.895Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "ok",
       "items": 14,
       "total": 50,
-      "last_ok_at": "2026-12-29T21:56:31.712Z"
+      "last_ok_at": "2026-12-30T10:44:47.895Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "ok",
-      "items": 1,
-      "total": 30,
-      "last_ok_at": "2026-12-29T21:56:31.712Z"
+      "items": 2,
+      "total": 26,
+      "last_ok_at": "2026-12-30T10:44:47.895Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "ok",
-      "items": 5,
+      "items": 7,
       "total": 60,
-      "last_ok_at": "2026-12-29T21:56:31.712Z"
+      "last_ok_at": "2026-12-30T10:44:47.895Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "empty",
       "items": 0,
-      "total": 102,
-      "last_ok_at": "2026-12-29T21:56:31.712Z"
+      "total": 103,
+      "last_ok_at": "2026-12-30T10:44:47.895Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2026-12-29T21:56:31.712Z"
+      "last_ok_at": "2026-12-30T10:44:47.895Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "ok",
       "items": 1,
       "total": 30,
-      "last_ok_at": "2026-12-29T21:56:31.712Z"
+      "last_ok_at": "2026-12-30T10:44:47.895Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "ok",
-      "items": 9,
+      "items": 11,
       "total": 100,
-      "last_ok_at": "2026-12-29T21:56:31.712Z"
+      "last_ok_at": "2026-12-30T10:44:47.895Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2026-12-29T21:56:31.712Z",
+      "fetched_at": "2026-12-30T10:44:47.895Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -132,54 +132,104 @@
   ],
   "items": [
     {
-      "id": "61741bda1e2a",
-      "title": "Освобождение от НДС на УСН в 2027 году: что реально изменилось перед новым годом и на что опереться бухгалтеру",
-      "summary": "Коллеги, под занавес 2026 года у многих в голове перемешались старые и новые редакции налоговых правил по НДС на УСН. Вокруг порогов доходов и сроков их снижения было столько правок и споров, что в…",
-      "url": "https://www.klerk.ru/user/2204873/726655/",
+      "id": "23baf0fce429",
+      "title": "Роспатент зарегистрировал ИИ-помощника «Анюта» для обращений в системы Минтруда",
+      "summary": "Разработка ФКУ «Соцтех» классифицирует и направляет обращения в техподдержку примерно за 5 секунд. Автоматическое распределение применяется при уверенности ИИ не менее 85%.",
+      "url": "https://www.klerk.ru/buh/news/726763/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-29T15:27:06.000Z",
+      "published_at": "2026-12-30T10:12:00.000Z",
       "topic": "taxes"
     },
     {
-      "id": "e6c35ebbd273",
-      "title": "Самозанятым могут перестроить правила ради пенсионных прав — Минфин готовится к обсуждению изменений",
-      "summary": "Предложения подготовят и рассмотрят в правительстве в 2027 году. Одна из целей — формирование пенсионных прав самозанятых.",
-      "url": "https://www.klerk.ru/buh/news/726633/",
+      "id": "6efaf07cfffa",
+      "title": "Можно ли поделить один вид деятельности между патентом и ОСНО: ответ эксперта",
+      "summary": "ИП на ПСН потеряет вычеты и отдаст весь НДС в бюджет.",
+      "url": "https://www.klerk.ru/buh/news/725875/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-29T14:36:16.000Z",
+      "published_at": "2026-12-30T10:02:00.000Z",
       "topic": "taxes"
     },
     {
-      "id": "6530852ccefd",
-      "title": "Силуанов: Минфин не планирует повышать налоги для малого бизнеса",
-      "summary": "Налоговую нагрузку не будут увеличивать при предстоящем пересмотре специальных налоговых режимов.",
-      "url": "https://www.klerk.ru/buh/news/726619/",
+      "id": "cb49fd006d01",
+      "title": "Желания двух школьников исполнил мэр Новосибирска",
+      "summary": "Максим Кудрявцев принял участие во всероссийской акции «Ёлка желаний». Подарки, которые он помог купить, адресатам вручил Дед Мороз.",
+      "url": "https://nsknews.info/news/zelaniia-dvux-skolnikov-ispolnil-mer-novosibirska",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-30T09:20:50.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "a73fc04a2bcb",
+      "title": "«Новогодний автобус» развёз подарки по детским больницам Новосибирска",
+      "summary": "«Новогодний автобус» объехал новосибирские больницы, чтобы вручить подарки детям, которые накануне праздника оказались не дома. Такую акцию каждый год устраивает благотворительный фонд «Завтра будет».",
+      "url": "https://nsknews.info/news/novogodnii-avtobus-razvez-podarki-po-detskim-bolnicam-novosibirska",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-30T09:07:50.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "c656a10dca37",
+      "title": "Как снизить налоговые риски работы с самозанятыми",
+      "summary": "Сегодня самозанятые стали новой широко распространенной экономической реалией. Поэтому можно смело заключать договоры с самозанятыми, которые официально именуются плательщиками налога на…",
+      "url": "https://www.klerk.ru/user/oleg-myasnikov/726773/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-29T14:22:30.000Z",
+      "published_at": "2026-12-30T08:27:06.000Z",
       "topic": "taxes"
     },
     {
-      "id": "2fc501b35844",
-      "title": "Деньги компаний и ИП в специализированных банках получат государственную страховку",
-      "summary": "Страховую защиту планируют распространить на банки, которые привлекают средства только компаний и предпринимателей. Инициатива вошла в приоритеты Госдумы на 2027 год.",
-      "url": "https://www.klerk.ru/buh/news/726412/",
+      "id": "095da0f877e9",
+      "title": "Льготные ставки УСН 1–5% и налоговые каникулы 0% сгорают с 1 января 2027 года: что успеть проверить 30 декабря",
+      "summary": "С 1 января 2027 года по закону № 363-ФЗ региональные пониженные ставки УСН сохраняются только для 51 группировки ОКВЭД из закрытого перечня НК РФ, а налоговые каникулы 0% для ИП прекращаются без…",
+      "url": "https://www.klerk.ru/user/1835035/726769/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-29T14:13:00.000Z",
+      "published_at": "2026-12-30T08:11:32.000Z",
       "topic": "taxes"
     },
     {
-      "id": "83f21be1de2c",
-      "title": "Лимит доходов для УСН вырастет до 518,9 млн рублей в 2027 году",
-      "summary": "С 1 января 2027 года коэффициент-дефлятор для УСН составит 1,153. Одновременно прекратит действовать нулевая ставка для впервые зарегистрированных ИП.",
-      "url": "https://www.klerk.ru/buh/news/726454/",
+      "id": "204a82d88199",
+      "title": "Как на УСН 15% списать товары в расходы",
+      "summary": "Торговая организация на УСН «Доходы минус расходы» провела инвентаризацию и обнаружила товары, которые подлежат списанию. Рассказываем, как их списать и учесть в расходах.",
+      "url": "https://www.klerk.ru/buh/articles/726744/",
       "source_name": "Клерк.ру",
       "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-29T13:16:00.000Z",
+      "published_at": "2026-12-30T08:03:36.000Z",
       "topic": "taxes"
+    },
+    {
+      "id": "ec61d93cb352",
+      "title": "Новогодняя премия: расходы на УСН, взносы и формулировки (часть 3)",
+      "summary": "Встречали формулировку: «Премия к Новому году — это часть оплаты труда: оформили приказом и положением, удержали НДФЛ, начислили взносы и спокойно списали в расходы на УСН «Доходы минус расходы»»?…",
+      "url": "https://www.klerk.ru/user/2538565/726689/",
+      "source_name": "Клерк.ру",
+      "source_url": "https://www.klerk.ru/",
+      "published_at": "2026-12-30T08:00:00.000Z",
+      "topic": "taxes"
+    },
+    {
+      "id": "8a32a8da7927",
+      "title": "Новый детский сад построили в Калининском районе Новосибирска",
+      "summary": "Учреждение для дошкольников разместят на двух первых этажах жилого дома. Здание разрешили ввести в эксплуатацию. Об этом сегодня в своих соцсетях сообщил мэр Максим Кудрявцев.",
+      "url": "https://nsknews.info/news/novyi-detskii-sad-postroili-v-kalininskom-raione-novosibirska",
+      "source_name": "Новосибирские новости",
+      "source_url": "https://nsknews.info/",
+      "published_at": "2026-12-30T06:47:00.000Z",
+      "topic": "city"
+    },
+    {
+      "id": "d872df9ecdb1",
+      "title": "В детских стационарах Новосибирска практически нет свободных мест",
+      "summary": "До Нового года — пара дней. В детской больнице время чувствуется иначе: здесь считают минуты до выписки. Болезнь не спрашивает, готовы ли вы к празднику. В приёмном покое пятилетняя Есения. У…",
+      "url": "https://www.nsktv.ru/news/medicine/v_detskikh_statsionarakh_novosibirska_prakticheski_net_svobodnykh_mest/",
+      "source_name": "Вести Новосибирск",
+      "source_url": "https://www.nsktv.ru/",
+      "published_at": "2026-12-30T02:36:24.000Z",
+      "topic": "city"
     },
     {
       "id": "ab7f95407bf3",
@@ -190,16 +240,6 @@
       "source_url": "https://infopro54.ru/category/news/society/culture/",
       "published_at": "2026-12-29T13:00:27.000Z",
       "topic": "culture"
-    },
-    {
-      "id": "1f5fa50ca9b3",
-      "title": "Половину прироста туристических МСП обеспечили три региона страны",
-      "summary": "За 12 месяцев количество малых и средних предприятий в туризме выросло более чем на 1 тыс. Около половины прироста обеспечили три региона.",
-      "url": "https://www.klerk.ru/buh/news/726406/",
-      "source_name": "Клерк.ру",
-      "source_url": "https://www.klerk.ru/",
-      "published_at": "2026-12-29T12:43:00.000Z",
-      "topic": "taxes"
     },
     {
       "id": "110867bfbd63",
@@ -252,26 +292,6 @@
       "topic": "city"
     },
     {
-      "id": "43ef280e665b",
-      "title": "Часть концессионных школ в Новосибирске откроют в I квартале 2027 года",
-      "summary": "Об этом сообщила пресс-служба губернатора Андрея Травникова. Сегодня он вместе с полпредом президента РФ в СФО Анатолием Серышевым проконтролировал ситуацию на четырёх из шести объектов: на улицах…",
-      "url": "https://nsknews.info/news/cast-koncessionnyx-skol-v-novosibirske-otkroiut-v-i-kvartale-2027-goda",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-28T12:15:00.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "baff0dc45537",
-      "title": "Анатолий Серышев посетил стройплощадки концессионных школ",
-      "summary": "Строительство шести школ в рамках концессионных соглашений в Новосибирске находится на личном контроле полномочного представителя президента Российской Федерации в Сибирском федеральном округе…",
-      "url": "https://nsknews.info/news/anatolii-serysev-posetil-stroiploshhadki-koncessionnyx-skol",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-28T12:15:00.000Z",
-      "topic": "city"
-    },
-    {
       "id": "bc37a2e385cc",
       "title": "Театральный год в Новосибирске был большой, плотный и без пауз",
       "summary": "Театральная жизнь была так плотно насыщенна событиями, что году потребовалась «бесшовная конструкция» — практически без летнего тайм-аута Сообщение Театральный год в Новосибирске был большой…",
@@ -280,16 +300,6 @@
       "source_url": "https://infopro54.ru/category/news/society/culture/",
       "published_at": "2026-12-28T12:00:03.000Z",
       "topic": "culture"
-    },
-    {
-      "id": "b526c175ef44",
-      "title": "Самозанятых в Новосибирской области стало вдвое больше в 2026 году",
-      "summary": "В целом по Сибири число предпринимателей с таким статусом выросло на 23% — до 1,9 млн физлиц и ИП. Такие данные приводит Россельхозбанк.",
-      "url": "https://nsknews.info/news/samozaniatyx-v-novosibirskoi-oblasti-stalo-vdvoe-bolse-v-2026-godu",
-      "source_name": "Новосибирские новости",
-      "source_url": "https://nsknews.info/",
-      "published_at": "2026-12-28T08:25:00.000Z",
-      "topic": "city"
     },
     {
       "id": "c7012920181c",
@@ -349,16 +359,6 @@
       "source_name": "Вести Новосибирск",
       "source_url": "https://www.nsktv.ru/",
       "published_at": "2026-12-24T07:52:43.000Z",
-      "topic": "city"
-    },
-    {
-      "id": "24d9b6060d8a",
-      "title": "Вектор безопасности: Дети и родители",
-      "summary": "Может ли ребенок научить родителя чему-то в вопросах безопасности на дороге? Что такое дорожные ловушки и как в них не попадать? Как убедить родителей, которые сами нарушают ПДД, изменить свое…",
-      "url": "https://www.nsktv.ru/news/transport/vektor_bezopasnosti_deti_i_roditeli/",
-      "source_name": "Вести Новосибирск",
-      "source_url": "https://www.nsktv.ru/",
-      "published_at": "2026-12-24T06:14:23.000Z",
       "topic": "city"
     },
     {
