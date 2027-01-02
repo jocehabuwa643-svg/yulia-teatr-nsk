@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T21:51:00.845Z",
+  "updated_at": "2027-01-02T10:22:16.865Z",
   "stale": false,
   "sources_total": 8,
-  "sources_failed": 0,
+  "sources_failed": 2,
   "sources_skipped": 4,
   "keep_days": 60,
   "max_items": 40,
@@ -11,81 +11,81 @@
       "name": "ФНС России (УФНС по Новосибирской области)",
       "url": "https://www.nalog.gov.ru/rn54/",
       "feed_url": "https://www.nalog.gov.ru/rn54/rss/",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "empty",
       "items": 0,
-      "total": 0,
-      "last_ok_at": "2027-01-01T21:51:00.845Z"
+      "total": 1,
+      "last_ok_at": "2027-01-02T10:22:16.865Z"
     },
     {
       "name": "Infopro54",
       "url": "https://infopro54.ru/category/news/society/culture/",
       "feed_url": "https://infopro54.ru/category/news/society/culture/feed/",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "ok",
       "items": 15,
       "total": 50,
-      "last_ok_at": "2027-01-01T21:51:00.845Z"
+      "last_ok_at": "2027-01-02T10:22:16.865Z"
     },
     {
       "name": "Вести Новосибирск",
       "url": "https://www.nsktv.ru/",
       "feed_url": "https://www.nsktv.ru/rss.php",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
-      "status": "ok",
-      "items": 2,
-      "total": 30,
+      "fetched_at": "2027-01-02T10:22:16.865Z",
+      "status": "error",
+      "items": 0,
+      "error": "robots.txt недоступен: https://www.nsktv.ru/robots.txt: таймаут 10000 мс",
       "last_ok_at": "2027-01-01T21:51:00.845Z"
     },
     {
       "name": "Новосибирские новости",
       "url": "https://nsknews.info/",
       "feed_url": "https://nsknews.info/feed/",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "ok",
       "items": 6,
       "total": 60,
-      "last_ok_at": "2027-01-01T21:51:00.845Z"
+      "last_ok_at": "2027-01-02T10:22:16.865Z"
     },
     {
       "name": "АиФ-Новосибирск",
       "url": "https://nsk.aif.ru/",
       "feed_url": "https://nsk.aif.ru/rss/all.php",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "ok",
       "items": 1,
-      "total": 102,
-      "last_ok_at": "2027-01-01T21:51:00.845Z"
+      "total": 86,
+      "last_ok_at": "2027-01-02T10:22:16.865Z"
     },
     {
       "name": "Infopro54 · бизнес",
       "url": "https://infopro54.ru/category/news/biznes/probiznes/",
       "feed_url": "https://infopro54.ru/category/news/biznes/probiznes/feed/",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "ok",
       "items": 10,
       "total": 50,
-      "last_ok_at": "2027-01-01T21:51:00.845Z"
+      "last_ok_at": "2027-01-02T10:22:16.865Z"
     },
     {
       "name": "Газета «Культура»",
       "url": "https://portal-kultura.ru/",
       "feed_url": "https://portal-kultura.ru/rss/",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
-      "status": "empty",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
+      "status": "error",
       "items": 0,
-      "total": 30,
+      "error": "robots.txt недоступен: https://portal-kultura.ru/robots.txt: таймаут 10000 мс",
       "last_ok_at": "2027-01-01T21:51:00.845Z"
     },
     {
       "name": "Клерк.ру",
       "url": "https://www.klerk.ru/",
       "feed_url": "https://www.klerk.ru/xml/index.xml",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "ok",
-      "items": 7,
+      "items": 6,
       "total": 100,
-      "last_ok_at": "2027-01-01T21:51:00.845Z"
+      "last_ok_at": "2027-01-02T10:22:16.865Z"
     }
   ],
   "skipped_sources": [
@@ -93,7 +93,7 @@
       "name": "Минкультуры Новосибирской области",
       "url": "https://mk.nso.ru/",
       "feed_url": "https://mk.nso.ru/rss.xml",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -103,7 +103,7 @@
       "name": "Правительство Новосибирской области",
       "url": "https://www.nso.ru/",
       "feed_url": "https://www.nso.ru/rss.xml",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -113,7 +113,7 @@
       "name": "Минкультуры России — новости министерства",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=2&lang=ru&TYPE=ministry&LIMIT=40&SECTION_ID=30",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
@@ -123,7 +123,7 @@
       "name": "Минкультуры России — культурная жизнь регионов",
       "url": "https://culture.gov.ru/press/news/",
       "feed_url": "https://culture.gov.ru/rssall/rss.php?ID=34&lang=ru&TYPE=news&LIMIT=40",
-      "fetched_at": "2027-01-01T21:51:00.845Z",
+      "fetched_at": "2027-01-02T10:22:16.865Z",
       "status": "skipped",
       "items": 0,
       "note": "источник недоступен с GitHub, используется при локальном запуске",
